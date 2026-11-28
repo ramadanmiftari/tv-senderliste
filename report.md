@@ -1,6 +1,6 @@
 # Senderliste – Prüfbericht 2026-11-28 11:55 UTC
 
-100 Sender in der Liste, 72 mit Programmführer. 24 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
+153 Sender in der Liste, 87 mit Programmführer. 24 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
 
 | Nr | Sender | Gruppe | Status | Auflösung | EPG |
 |---|---|---|---|---|---|

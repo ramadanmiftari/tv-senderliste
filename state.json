@@ -17,7 +17,17 @@
  "http://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
+ },
+ "https://284824cf70404fdfb6ddf9349009c710.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6066/master.m3u8": {
+  "fails": 2,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": null
+ },
+ "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8": {
+  "fails": 0,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-582-WORBDACHDEFAST-WHALETVPLUS/582/whaletvplus/hls/master/playlist.m3u8": {
   "fails": 0,
@@ -47,7 +57,37 @@
  "https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
+ },
+ "https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8": {
+  "fails": 0,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": "2026-11-28 18:33 UTC"
+ },
+ "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8": {
+  "fails": 0,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": "2026-11-28 18:33 UTC"
+ },
+ "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8": {
+  "fails": 0,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": "2026-11-28 18:33 UTC"
+ },
+ "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8": {
+  "fails": 0,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": "2026-11-28 18:33 UTC"
+ },
+ "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8": {
+  "fails": 0,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": "2026-11-28 18:33 UTC"
+ },
+ "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8": {
+  "fails": 0,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://canli.tgrthaber.com/tgrt.m3u8": {
   "fails": 0,
@@ -98,6 +138,11 @@
   "fails": 8,
   "first_seen": "2026-11-26 00:24 UTC",
   "last_ok": null
+ },
+ "https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8": {
+  "fails": 0,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/tracks-v2a1/mono.m3u8": {
   "fails": 0,
@@ -169,6 +214,16 @@
   "first_seen": "2026-11-26 00:24 UTC",
   "last_ok": "2026-11-27 12:36 UTC"
  },
+ "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8": {
+  "fails": 2,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": null
+ },
+ "https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8": {
+  "fails": 2,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": null
+ },
  "https://live.fieritv.com/hls/fieritv/index.m3u8": {
   "fails": 0,
   "first_seen": "2026-11-26 00:24 UTC",
@@ -192,7 +247,7 @@
  "https://mcdn-one.ard.de/ardone/hls/master.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8": {
   "fails": 0,
@@ -232,17 +287,22 @@
  "https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/master.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
+ },
+ "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8": {
+  "fails": 0,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://mdrtvthhls.akamaized.net/hls/live/2016880/mdrtvth/master.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8": {
   "fails": 0,
@@ -277,17 +337,37 @@
  "https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
+ },
+ "https://regiotv-b.iptv-playoutcenter.de/regiotv-b/regiotv-b.stream_1/playlist.m3u8": {
+  "fails": 0,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": "2026-11-28 18:33 UTC"
+ },
+ "https://regiotv-s.iptv-playoutcenter.de/regiotv-s/regiotv-s.stream_1/playlist.m3u8": {
+  "fails": 0,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": "2026-11-28 18:33 UTC"
+ },
+ "https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8": {
+  "fails": 0,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": "2026-11-28 18:33 UTC"
+ },
+ "https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8": {
+  "fails": 0,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8": {
   "fails": 0,
@@ -305,7 +385,7 @@
   "last_ok": "2026-11-28 11:55 UTC"
  },
  "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8": {
-  "fails": 0,
+  "fails": 1,
   "first_seen": "2026-11-26 00:24 UTC",
   "last_ok": "2026-11-28 11:55 UTC"
  },
@@ -357,12 +437,12 @@
  "https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8": {
   "fails": 0,
@@ -407,7 +487,12 @@
  "https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
+ },
+ "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8": {
+  "fails": 2,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": null
  },
  "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8": {
   "fails": 0,
@@ -487,7 +572,12 @@
  "https://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
+ },
+ "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8": {
+  "fails": 0,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://wdrfs247.akamaized.net/hls/live/681509/wdr_msl4_fs247/index.m3u8": {
   "fails": 0,
@@ -502,21 +592,26 @@
  "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
+ },
+ "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8": {
+  "fails": 0,
+  "first_seen": "2026-11-28 18:32 UTC",
+  "last_ok": "2026-11-28 18:33 UTC"
  },
  "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8": {
   "fails": 3,
   "first_seen": "2026-11-26 00:24 UTC",
-  "last_ok": "2026-11-26 04:29 UTC"
+  "last_ok": "2026-11-28 18:33 UTC"
  }
 }

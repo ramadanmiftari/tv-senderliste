@@ -88,3 +88,50 @@ tvdielli.com
 # International: Al Jazeera English, DW English
 getaj.net
 amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv
+
+# Deutsch (neu 28.11.): hr, KiKA, MagentaMusik 360
+hrhls.akamaized.net
+kikahls.akamaized.net
+streaming.magentamusik.de
+
+# Filme, Serien, Dokus, Sport (offizielle Gratis-Sender: Rakuten TV, Grjngo, Zee One, Autentic, Adventure Earth, Love the Planet, FIFA+, Freesports, Strongman, Horse & Country)
+284824cf70404fdfb6ddf9349009c710.mediatailor.eu-west-1.amazonaws.com
+ecac08c9e2214375b907d6825aaf9a01.mediatailor.eu-west-1.amazonaws.com
+968754c2483045c1a9a7f677caec35b6.mediatailor.eu-west-1.amazonaws.com
+af230031eeac45f3b78d4f8a13265105.mediatailor.eu-west-1.amazonaws.com
+cbb622b29f5d43b598991f3fa19de291.mediatailor.eu-west-1.amazonaws.com
+amogonetworx-grjngo-3-dk.samsung.wurl.tv
+e4955b54.wurl.com
+9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com
+cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com
+a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com
+amg01821-amg01821c12-rlaxx-gb-10461.playouts.now.amagi.tv
+4397879b.wurl.com
+mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv
+rightsboosterltd-scl-2-eu.rakuten.wurl.tv
+hnc-free-viewlift.amagi.tv
+
+# Regional (eigene Server der Lokalsender bzw. ihres Sendedienstleisters)
+iptv-playoutcenter.de
+stream.hamburg1.de
+welocal.stream
+stream.welocal.world
+alex-stream.rosebud-media.de
+hls1.wtnet.de
+5889e7d0d6e28.streamlock.net
+fms.nrwision.de
+
+# Türkçe (neu 28.11.): Tele1, Kanal 7, Beyaz TV, TVNET, GZT, HT Spor, TJK, Doğan (Dream Türk, Euro D), Power, Cine 1, Ekotürk, Spacetoon, Kanal Hayat
+tele1-live.ercdn.net
+kanal7.blutv.com
+mn-nl.mncdn.com
+tvnet-live.lg.mncdn.com
+gzttv-live.lg.mncdn.com
+ciner.daioncdn.net
+tjktv-live.tjk.org
+live.duhnet.tv
+livetv.powerapp.com.tr
+canliyayin.cine1.com.tr
+cdn.ekoturk.net
+live-tr-next.spacetoongo.com
+tbn02a.ltnschedule.com

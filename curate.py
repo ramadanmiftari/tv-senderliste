@@ -145,11 +145,14 @@ def main():
             c["geo"] = True
         return c["ok"] or c["geo"] or c["fails"] <= MAX_FAILS and c.get("note") != "HTTP 404"
 
-    best = {}
+    best, names = {}, set()
     for c in sorted(cands, key=lambda c: (not c["ok"], c["prio"], -c["height"], not c["url"].startswith("https"))):
         key = c["id"] or norm(c["name"])
-        if keep(c) and key not in best:
+        # The two source lists name the same channel with different ids ("hr-fernsehen" twice): one per name.
+        nkey = (c["group"], norm(c["name"]))
+        if keep(c) and key not in best and nkey not in names:
             best[key] = c
+            names.add(nkey)
     chans = sorted(best.values(), key=lambda c: (cfg["group_order"].index(c["group"]), c["prio"], c["name"].lower()))
 
     # 4. Guide: take matching channels from the XMLTV sources, rename their ids to ours.

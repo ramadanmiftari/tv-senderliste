@@ -1,20 +1,115 @@
 {
   "publish_base": "https://raw.githubusercontent.com/ramadanmiftari/tv-senderliste/main",
-  "group_order": ["Deutsch", "Türkçe", "Shqip", "Kosova", "Islam", "Anime", "International"],
-  "playlists": [
-    {"group": "Deutsch", "priority": 1, "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_germany.m3u8"},
-    {"group": "Deutsch", "priority": 2, "url": "https://iptv-org.github.io/iptv/countries/de.m3u", "only": "^(RedBullTV\\.at@DE|TerraMaterWILD\\.de@German|WeltderWunderTV\\.de|Dokusat\\.de|Nachrichten360\\.de|VolksmusikTV\\.de)"},
-    {"group": "Türkçe", "priority": 1, "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_turkey.m3u8"},
-    {"group": "Türkçe", "priority": 2, "url": "https://iptv-org.github.io/iptv/countries/tr.m3u", "only": "^(ATV|KanalD|StarTV|TV8|AHaber|NOW|ShowTV|NTV|HalkTV|24TV|TV4|A2TV|ASpor|MinikaCocuk|MinikaGo|TGRTHaber|KralPopTV|TBMMTV|CNBCe|TRTGenc|TRTDiyanetCocuk)\\.tr@"},
-    {"group": "Islam", "priority": 1, "url": "https://iptv-org.github.io/iptv/categories/religious.m3u", "only": "^(AlQuranAlKareemTV\\.sa|AlSunnahAlNabawiyahTV\\.sa|QatarTVTheHolyQuran\\.qa|DiyanetTV\\.tr|IqraaQuran\\.sa|IqraaAfricaEurope\\.sa|SemerkandTV\\.tr|LalegulTV\\.tr)@"},
-    {"group": "Anime", "priority": 1, "url": "https://iptv-org.github.io/iptv/categories/animation.m3u", "only": "^(Naruto\\.us@US|RetroCrush\\.us|YuGiOh\\.us|SonicTV\\.us)"},
-    {"group": "Shqip", "priority": 1, "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_albania.m3u8"},
-    {"group": "Shqip", "priority": 2, "url": "https://iptv-org.github.io/iptv/countries/al.m3u"},
-    {"group": "Kosova", "priority": 1, "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_kosovo.m3u8"},
-    {"group": "Kosova", "priority": 2, "url": "https://iptv-org.github.io/iptv/countries/xk.m3u"},
-    {"group": "International", "priority": 2, "url": "https://iptv-org.github.io/iptv/categories/news.m3u", "only": "^(AlJazeera\\.qa@English$|DW\\.de@English$)"}
+  "group_order": [
+    "Deutsch",
+    "Türkçe",
+    "Shqip",
+    "Kosova",
+    "Islam",
+    "Anime",
+    "Filme",
+    "Serien",
+    "Dokus",
+    "Kinder",
+    "Sport",
+    "Regional",
+    "International"
   ],
-  "exclude_names": ["\\bEBA\\b"],
+  "playlists": [
+    {
+      "group": "Deutsch",
+      "priority": 1,
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_germany.m3u8"
+    },
+    {
+      "group": "Deutsch",
+      "priority": 2,
+      "url": "https://iptv-org.github.io/iptv/countries/de.m3u",
+      "only": "^(RedBullTV\\.at@DE|TerraMaterWILD\\.de@German|WeltderWunderTV\\.de|Dokusat\\.de|Nachrichten360\\.de|VolksmusikTV\\.de|ARDalpha\\.de|hrfernsehen\\.de@SD|KiKA\\.de@SD|phoenix\\.de|tagesschau24\\.de|BRFernsehen\\.de@Sud|NDRFernsehen\\.de|MDRFernsehen\\.de@Sachsen|rbbFernsehen\\.de@(Berlin|Brandenburg)|RadioBremenFernsehen\\.de|SWRFernsehen(BadenWurttemberg|RheinlandPfalz)\\.de|SRFernsehen\\.de|WDRFernsehen\\.de@Koln|DasErste\\.de@HD|arte\\.de@SD|DeluxeDance\\.de|MagentaMusik360\\.de)"
+    },
+    {
+      "group": "Türkçe",
+      "priority": 1,
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_turkey.m3u8"
+    },
+    {
+      "group": "Türkçe",
+      "priority": 2,
+      "url": "https://iptv-org.github.io/iptv/countries/tr.m3u",
+      "only": "^(ATV|KanalD|StarTV|TV8|AHaber|NOW|ShowTV|NTV|HalkTV|24TV|TV4|A2TV|ASpor|MinikaCocuk|MinikaGo|TGRTHaber|KralPopTV|TBMMTV|CNBCe|TRTGenc|TRTDiyanetCocuk|TRT1|TRT2|TRTAvaz|TRTKurdi|TRTTurk|TRTBelgesel|TRTCocuk|TRTHaber|TRTSporYildiz|Tele1|Kanal7|BeyazTV|TVNET|GZT|HTSporTV|TJKTV|DreamTurk|EuroD|PowerTV|Cine1|Ekoturk|Number1TV|Number1Ask|Number1Damar|Number1Dance|TGRTBelgesel|SpacetoonTurkey|KanalHayat|TV264|FlashHaberTV|360)\\.tr@"
+    },
+    {
+      "group": "Islam",
+      "priority": 1,
+      "url": "https://iptv-org.github.io/iptv/categories/religious.m3u",
+      "only": "^(AlQuranAlKareemTV\\.sa|AlSunnahAlNabawiyahTV\\.sa|QatarTVTheHolyQuran\\.qa|DiyanetTV\\.tr|IqraaQuran\\.sa|IqraaAfricaEurope\\.sa|SemerkandTV\\.tr|LalegulTV\\.tr)@"
+    },
+    {
+      "group": "Anime",
+      "priority": 1,
+      "url": "https://iptv-org.github.io/iptv/categories/animation.m3u",
+      "only": "^(Naruto\\.us@US|RetroCrush\\.us|YuGiOh\\.us|SonicTV\\.us)"
+    },
+    {
+      "group": "Shqip",
+      "priority": 1,
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_albania.m3u8"
+    },
+    {
+      "group": "Shqip",
+      "priority": 2,
+      "url": "https://iptv-org.github.io/iptv/countries/al.m3u"
+    },
+    {
+      "group": "Kosova",
+      "priority": 1,
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_kosovo.m3u8"
+    },
+    {
+      "group": "Kosova",
+      "priority": 2,
+      "url": "https://iptv-org.github.io/iptv/countries/xk.m3u"
+    },
+    {
+      "group": "Filme",
+      "priority": 2,
+      "url": "https://iptv-org.github.io/iptv/countries/de.m3u",
+      "only": "^(RakutenTV(Action|Comedy|Drama|Family|Top)Movies\\.es@Germany|GrjngoWesternMovies\\.de)"
+    },
+    {
+      "group": "Serien",
+      "priority": 2,
+      "url": "https://iptv-org.github.io/iptv/countries/de.m3u",
+      "only": "^(ZeeOne\\.uk@German)"
+    },
+    {
+      "group": "Dokus",
+      "priority": 2,
+      "url": "https://iptv-org.github.io/iptv/countries/de.m3u",
+      "only": "^(AutenticHistory\\.de|AutenticTravel\\.de|AdventureEarth\\.de|LoveThePlanet\\.es@DE)"
+    },
+    {
+      "group": "Sport",
+      "priority": 2,
+      "url": "https://iptv-org.github.io/iptv/countries/de.m3u",
+      "only": "^(FIFAPlus\\.uk@German|WorldofFreesports\\.de|Strongman\\.us@Germany|HorseCountryTV\\.uk|MoreThanSportsTV\\.de)"
+    },
+    {
+      "group": "Regional",
+      "priority": 2,
+      "url": "https://iptv-org.github.io/iptv/countries/de.m3u",
+      "only": "^(Hamburg1|MunchenTV|FrankenFernsehen|OberpfalzTV|RegioTV(Bodensee|Stuttgart)|SaarlandFernsehen1|SachsenEins|SachsenFernsehen(Chemnitz|Leipzig|Dresden)|AllgauTV|AugsburgTV|TVIngolstadt|NiederbayernTV\\w*|AlexBerlin|noa4(Hamburg|Norderstedt)|TideTV|NRWision|TVMainfranken|TVOberfranken|RiC)\\.de@"
+    },
+    {
+      "group": "International",
+      "priority": 2,
+      "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
+      "only": "^(AlJazeera\\.qa@English$|DW\\.de@English$)"
+    }
+  ],
+  "exclude_names": [
+    "\\bEBA\\b"
+  ],
   "guides": [
     "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
