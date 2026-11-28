@@ -74,7 +74,7 @@
       "group": "Filme",
       "priority": 2,
       "url": "https://iptv-org.github.io/iptv/countries/de.m3u",
-      "only": "^(RakutenTV(Action|Comedy|Drama|Family|Top)Movies\\.es@Germany|GrjngoWesternMovies\\.de)"
+      "only": "^(GrjngoWesternMovies\\.de)"
     },
     {
       "group": "Serien",
