@@ -1,4 +1,4 @@
-# Senderliste – Prüfbericht 2026-12-03 02:32 UTC
+# Senderliste – Prüfbericht 2026-12-04 04:28 UTC
 
 143 Sender in der Liste, 81 mit Programmführer. 27 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
 
@@ -75,7 +75,7 @@
 | 69 | Kral Pop TV | Türkçe | geo (in DE ok) | ?p | – |
 | 70 | Minika Cocuk | Türkçe | OK | 720p | ja |
 | 71 | Minika Go | Türkçe | OK | 720p | ja |
-| 72 | NOW | Türkçe | OK | ?p | ja |
+| 72 | NOW | Türkçe | Fehler 1x: TimeoutError | ?p | ja |
 | 73 | NTV | Türkçe | OK | 1080p | ja |
 | 74 | Number 1 Ask | Türkçe | OK | 720p | – |
 | 75 | Number 1 Damar | Türkçe | OK | 720p | – |
@@ -109,11 +109,11 @@
 | 103 | Diyanet TV | Islam | OK | 1080p | ja |
 | 104 | Iqraa Africa & Europe | Islam | OK | 1080p | – |
 | 105 | Iqraa Quran | Islam | OK | 1080p | – |
-| 106 | Lalegul TV | Islam | OK | ?p | ja |
+| 106 | Lalegul TV | Islam | OK | 720p | ja |
 | 107 | Qatar TV The Holy Quran | Islam | OK | 1080p | – |
 | 108 | Naruto | Anime | OK | 1080p | – |
 | 109 | RetroCrush | Anime | OK | 1080p | – |
-| 110 | Sonic TV | Anime | OK | 720p | – |
+| 110 | Sonic TV | Anime | OK | 480p | – |
 | 111 | Yu-Gi-Oh! | Anime | OK | 1080p | – |
 | 112 | Grjngo Western Movies | Filme | OK | 720p | – |
 | 113 | Zee One German | Serien | OK | 720p | – |
@@ -150,19 +150,19 @@
 
 ## Vorübergehend entfernt
 
-- SCHLAGER DELUXE (Deutsch): 13x HTTP 404
-- TRT Belgesel (Türkçe): 4x HTTP 503
-- 24 TV (Türkçe): 1x HTTP 404
-- GZT (Türkçe): 5x HTTP 404
-- Kanal 7 (Türkçe): 5x URLError
-- Kanal Hayat (Türkçe): 5x URLError
-- Tele 1 (Türkçe): 2x HTTP 404
-- TV 4 (Türkçe): 1x HTTP 404
-- TVNET (Türkçe): 5x HTTP 404
-- Al Quran Al Kareem TV (Islam): 4x HTTP 404
-- Al Sunnah Al Nabawiyah TV (Islam): 4x HTTP 404
-- Kanali 7 (Shqip): 13x HTTP 404
-- A2 CNN Albania (Shqip): 13x URLError
-- TV Apollon (Shqip): 6x URLError
-- Hamburg 1 (Regional): 5x URLError
-- Tide TV (Regional): 5x URLError
+- SCHLAGER DELUXE (Deutsch): 14x HTTP 404
+- TRT Belgesel (Türkçe): 5x HTTP 503
+- 24 TV (Türkçe): 2x HTTP 404
+- GZT (Türkçe): 6x HTTP 404
+- Kanal 7 (Türkçe): 6x URLError
+- Kanal Hayat (Türkçe): 6x URLError
+- Tele 1 (Türkçe): 3x HTTP 404
+- TV 4 (Türkçe): 2x HTTP 404
+- TVNET (Türkçe): 6x HTTP 404
+- Al Quran Al Kareem TV (Islam): 5x HTTP 404
+- Al Sunnah Al Nabawiyah TV (Islam): 5x HTTP 404
+- Kanali 7 (Shqip): 14x HTTP 404
+- A2 CNN Albania (Shqip): 14x URLError
+- TV Apollon (Shqip): 7x URLError
+- Hamburg 1 (Regional): 6x URLError
+- Tide TV (Regional): 6x URLError
