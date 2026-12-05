@@ -1,4 +1,4 @@
-# Senderliste – Prüfbericht 2026-12-04 04:28 UTC
+# Senderliste – Prüfbericht 2026-12-05 12:08 UTC
 
 143 Sender in der Liste, 81 mit Programmführer. 27 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
 
@@ -48,7 +48,7 @@
 | 42 | Volksmusik TV | Deutsch | OK | 1080p | – |
 | 43 | Welt der Wunder TV | Deutsch | OK | 1080p | ja |
 | 44 | TRT 1 | Türkçe | OK | 1440p | ja |
-| 45 | TRT 2 | Türkçe | OK | 1440p | ja |
+| 45 | TRT 2 | Türkçe | geo (in DE ok) | ?p | ja |
 | 46 | TRT Arabi | Türkçe | OK | 1440p | ja |
 | 47 | TRT Avaz | Türkçe | OK | 1440p | ja |
 | 48 | TRT Haber | Türkçe | OK | 1440p | ja |
@@ -75,7 +75,7 @@
 | 69 | Kral Pop TV | Türkçe | geo (in DE ok) | ?p | – |
 | 70 | Minika Cocuk | Türkçe | OK | 720p | ja |
 | 71 | Minika Go | Türkçe | OK | 720p | ja |
-| 72 | NOW | Türkçe | Fehler 1x: TimeoutError | ?p | ja |
+| 72 | NOW | Türkçe | OK | ?p | ja |
 | 73 | NTV | Türkçe | OK | 1080p | ja |
 | 74 | Number 1 Ask | Türkçe | OK | 720p | – |
 | 75 | Number 1 Damar | Türkçe | OK | 720p | – |
@@ -84,28 +84,28 @@
 | 78 | Power TV | Türkçe | OK | 1080p | ja |
 | 79 | Star TV | Türkçe | OK | ?p | ja |
 | 80 | TBMM TV | Türkçe | OK | ?p | – |
-| 81 | TGRT Haber | Türkçe | OK | ?p | ja |
-| 82 | TJK TV | Türkçe | OK | 1080p | – |
-| 83 | TRT Belgesel | Türkçe | geo (in DE ok) | ?p | ja |
-| 84 | TRT Diyanet Cocuk | Türkçe | OK | 1440p | ja |
-| 85 | TRT Genc | Türkçe | OK | 1440p | ja |
-| 86 | TRT Spor Yildiz | Türkçe | OK | 1440p | ja |
-| 87 | TV 264 | Türkçe | OK | 1080p | – |
-| 88 | TV8 | Türkçe | OK | 1080p | ja |
-| 89 | AlbKanale Music TV | Shqip | OK | 1080p | – |
-| 90 | CNA | Shqip | OK | ?p | – |
-| 91 | News 24 | Shqip | OK | 1080p | – |
-| 92 | Ora News | Shqip | OK | ?p | – |
-| 93 | Syri | Shqip | OK | ?p | ja |
-| 94 | Tropoja | Shqip | OK | 1080p | – |
-| 95 | Vizion Plus | Shqip | OK | 1080p | ja |
-| 96 | Fieri Tv | Shqip | OK | 720p | – |
-| 97 | RTK 3 | Kosova | OK | 720p | ja |
-| 98 | Kohavision | Kosova | OK | ?p | – |
-| 99 | RTV21 | Kosova | OK | ?p | ja |
-| 100 | T7 | Kosova | OK | 720p | ja |
-| 101 | TV Arta | Kosova | OK | 720p | ja |
-| 102 | TV Syri | Kosova | OK | 720p | ja |
+| 81 | Tele 1 | Türkçe | OK | ?p | ja |
+| 82 | TGRT Haber | Türkçe | OK | ?p | ja |
+| 83 | TJK TV | Türkçe | OK | 1080p | – |
+| 84 | TRT Belgesel | Türkçe | geo (in DE ok) | ?p | ja |
+| 85 | TRT Diyanet Cocuk | Türkçe | OK | 1440p | ja |
+| 86 | TRT Genc | Türkçe | OK | 1440p | ja |
+| 87 | TRT Spor Yildiz | Türkçe | OK | 1440p | ja |
+| 88 | TV 264 | Türkçe | OK | 1080p | – |
+| 89 | TV8 | Türkçe | OK | 1080p | ja |
+| 90 | AlbKanale Music TV | Shqip | OK | 1080p | – |
+| 91 | CNA | Shqip | OK | ?p | – |
+| 92 | News 24 | Shqip | OK | 1080p | – |
+| 93 | Ora News | Shqip | OK | ?p | – |
+| 94 | Syri | Shqip | OK | ?p | ja |
+| 95 | Tropoja | Shqip | OK | 1080p | – |
+| 96 | Vizion Plus | Shqip | OK | 1080p | ja |
+| 97 | Fieri Tv | Shqip | OK | 720p | – |
+| 98 | RTK 3 | Kosova | OK | 720p | ja |
+| 99 | Kohavision | Kosova | OK | ?p | – |
+| 100 | RTV21 | Kosova | OK | ?p | ja |
+| 101 | T7 | Kosova | OK | 720p | ja |
+| 102 | TV Arta | Kosova | OK | 720p | ja |
 | 103 | Diyanet TV | Islam | OK | 1080p | ja |
 | 104 | Iqraa Africa & Europe | Islam | OK | 1080p | – |
 | 105 | Iqraa Quran | Islam | OK | 1080p | – |
@@ -150,19 +150,19 @@
 
 ## Vorübergehend entfernt
 
-- SCHLAGER DELUXE (Deutsch): 14x HTTP 404
-- TRT Belgesel (Türkçe): 5x HTTP 503
-- 24 TV (Türkçe): 2x HTTP 404
-- GZT (Türkçe): 6x HTTP 404
-- Kanal 7 (Türkçe): 6x URLError
-- Kanal Hayat (Türkçe): 6x URLError
-- Tele 1 (Türkçe): 3x HTTP 404
-- TV 4 (Türkçe): 2x HTTP 404
-- TVNET (Türkçe): 6x HTTP 404
-- Al Quran Al Kareem TV (Islam): 5x HTTP 404
-- Al Sunnah Al Nabawiyah TV (Islam): 5x HTTP 404
-- Kanali 7 (Shqip): 14x HTTP 404
-- A2 CNN Albania (Shqip): 14x URLError
-- TV Apollon (Shqip): 7x URLError
-- Hamburg 1 (Regional): 6x URLError
-- Tide TV (Regional): 6x URLError
+- SCHLAGER DELUXE (Deutsch): 15x HTTP 404
+- TRT Belgesel (Türkçe): 6x HTTP 503
+- 24 TV (Türkçe): 3x HTTP 404
+- GZT (Türkçe): 7x HTTP 404
+- Kanal 7 (Türkçe): 7x URLError
+- Kanal Hayat (Türkçe): 7x URLError
+- TV 4 (Türkçe): 3x HTTP 404
+- TVNET (Türkçe): 7x HTTP 404
+- Al Quran Al Kareem TV (Islam): 6x HTTP 404
+- Al Sunnah Al Nabawiyah TV (Islam): 6x HTTP 404
+- Kanali 7 (Shqip): 15x HTTP 404
+- A2 CNN Albania (Shqip): 15x URLError
+- TV Apollon (Shqip): 8x URLError
+- TV Syri (Kosova): 1x HTTP 404
+- Hamburg 1 (Regional): 7x URLError
+- Tide TV (Regional): 7x URLError
