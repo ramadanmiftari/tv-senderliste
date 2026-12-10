@@ -1,6 +1,6 @@
-# Senderliste – Prüfbericht 2026-12-09 16:55 UTC
+# Senderliste – Prüfbericht 2026-12-10 18:26 UTC
 
-141 Sender in der Liste, 79 mit Programmführer. 27 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
+141 Sender in der Liste, 79 mit Programmführer. 28 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
 
 | Nr | Sender | Gruppe | Status | Auflösung | EPG |
 |---|---|---|---|---|---|
@@ -11,99 +11,99 @@
 | 5 | BR Süd | Deutsch | OK | 1080p | ja |
 | 6 | Das Erste | Deutsch | OK | 1080p | ja |
 | 7 | DELUXE MUSIC | Deutsch | OK | 720p | ja |
-| 8 | DELUXE MUSIC RAP | Deutsch | OK | 480p | ja |
-| 9 | HR | Deutsch | OK | 1080p | ja |
-| 10 | KiKa | Deutsch | OK | 1080p | ja |
-| 11 | MDR Sachsen | Deutsch | geo (in DE ok) | ?p | ja |
-| 12 | MDR Sachsen-Anhalt | Deutsch | geo (in DE ok) | ?p | ja |
-| 13 | MDR Thüringen | Deutsch | geo (in DE ok) | ?p | ja |
-| 14 | NDR Hamburg | Deutsch | OK | 1080p | ja |
-| 15 | NDR International | Deutsch | OK | 1080p | ja |
-| 16 | NDR Mecklenburg-Vorpommern | Deutsch | OK | 1080p | ja |
-| 17 | NDR Niedersachsen | Deutsch | OK | 1080p | ja |
-| 18 | NDR Schleswig-Holstein | Deutsch | OK | 1080p | ja |
-| 19 | ONE | Deutsch | geo (in DE ok) | ?p | ja |
-| 20 | Phoenix | Deutsch | geo (in DE ok) | ?p | ja |
-| 21 | Radio Bremen | Deutsch | geo (in DE ok) | ?p | – |
-| 22 | RBB Berlin | Deutsch | geo (in DE ok) | ?p | ja |
-| 23 | RBB Brandenburg | Deutsch | geo (in DE ok) | ?p | ja |
-| 24 | SR | Deutsch | OK | 720p | ja |
-| 25 | SWR Baden-Württemberg | Deutsch | geo (in DE ok) | ?p | ja |
-| 26 | SWR Rheinland-Pfalz | Deutsch | geo (in DE ok) | ?p | ja |
-| 27 | Tagesschau24 | Deutsch | OK | 720p | ja |
-| 28 | WDR | Deutsch | OK | 720p | ja |
-| 29 | Welt | Deutsch | geo (in DE ok) | ?p | ja |
-| 30 | ZDF | Deutsch | geo (in DE ok) | ?p | ja |
-| 31 | ZDFinfo | Deutsch | geo (in DE ok) | ?p | ja |
-| 32 | ZDFneo | Deutsch | geo (in DE ok) | ?p | ja |
-| 33 | Dokusat | Deutsch | OK | 1080p | ja |
-| 34 | MagentaMusik 360 | Deutsch | geo (in DE ok) | ?p | – |
-| 35 | MDR Fernsehen | Deutsch | geo (in DE ok) | ?p | ja |
-| 36 | Nachrichten 360 | Deutsch | OK | 1080p | – |
-| 37 | NDR Fernsehen | Deutsch | OK | 1080p | ja |
-| 38 | Red Bull TV DE | Deutsch | OK | 1080p | – |
-| 39 | Terra Mater WILD | Deutsch | OK | 1080p | – |
-| 40 | Volksmusik TV | Deutsch | OK | 1080p | – |
-| 41 | Welt der Wunder TV | Deutsch | OK | 1080p | ja |
-| 42 | TRT 1 | Türkçe | OK | 1440p | ja |
-| 43 | TRT 2 | Türkçe | OK | 1440p | ja |
-| 44 | TRT Arabi | Türkçe | OK | 1440p | ja |
-| 45 | TRT Avaz | Türkçe | OK | 1440p | ja |
-| 46 | TRT Haber | Türkçe | OK | 1440p | ja |
-| 47 | TRT Kurdî | Türkçe | OK | 1440p | ja |
-| 48 | TRT Müzik | Türkçe | OK | 1440p | ja |
-| 49 | TRT Spor | Türkçe | geo (in DE ok) | ?p | ja |
-| 50 | TRT Spor 2 | Türkçe | geo (in DE ok) | ?p | – |
-| 51 | TRT Türk | Türkçe | OK | 1440p | ja |
-| 52 | TRT World | Türkçe | OK | 1440p | ja |
-| 53 | TRT Çocuk | Türkçe | OK | 1440p | ja |
-| 54 | A Haber | Türkçe | OK | 1080p | ja |
-| 55 | A Spor SD | Türkçe | OK | 1080p | – |
-| 56 | A2TV | Türkçe | Fehler 1x: TimeoutError | ?p | – |
-| 57 | Cine 1 | Türkçe | OK | 1080p | – |
-| 58 | CNBC-e | Türkçe | OK | 1080p | ja |
-| 59 | Dream Turk | Türkçe | OK | ?p | ja |
-| 60 | Ekoturk | Türkçe | OK | 720p | ja |
-| 61 | Euro D | Türkçe | OK | ?p | ja |
-| 62 | Flash Haber TV | Türkçe | OK | 1080p | ja |
-| 63 | Halk TV SD | Türkçe | OK | 1080p | – |
-| 64 | HTSpor TV | Türkçe | OK | 1080p | ja |
-| 65 | Kanal D | Türkçe | OK | 1080p | ja |
-| 66 | Kral Pop TV | Türkçe | geo (in DE ok) | ?p | – |
-| 67 | Minika Cocuk | Türkçe | OK | 720p | ja |
-| 68 | Minika Go | Türkçe | OK | 720p | ja |
-| 69 | NOW | Türkçe | Fehler 1x: TimeoutError | ?p | ja |
-| 70 | NTV | Türkçe | OK | 1080p | ja |
-| 71 | Number 1 Ask | Türkçe | OK | 720p | – |
-| 72 | Number 1 Damar | Türkçe | OK | 720p | – |
-| 73 | Number 1 Dance | Türkçe | OK | 720p | – |
-| 74 | Number 1 TV | Türkçe | OK | ?p | ja |
-| 75 | Power TV | Türkçe | OK | 1080p | ja |
-| 76 | Star TV | Türkçe | OK | ?p | ja |
-| 77 | TBMM TV | Türkçe | OK | ?p | – |
-| 78 | TGRT Haber | Türkçe | OK | ?p | ja |
-| 79 | TJK TV | Türkçe | OK | 1080p | – |
-| 80 | TRT Belgesel | Türkçe | geo (in DE ok) | ?p | ja |
-| 81 | TRT Diyanet Cocuk | Türkçe | OK | 1440p | ja |
-| 82 | TRT Genc | Türkçe | OK | 1440p | ja |
-| 83 | TRT Spor Yildiz | Türkçe | OK | 1440p | ja |
-| 84 | TV 264 | Türkçe | OK | 1080p | – |
-| 85 | TV8 | Türkçe | OK | 1080p | ja |
-| 86 | AlbKanale Music TV | Shqip | OK | 1080p | – |
-| 87 | CNA | Shqip | OK | ?p | – |
-| 88 | News 24 | Shqip | OK | 1080p | – |
-| 89 | Ora News | Shqip | OK | ?p | – |
-| 90 | Syri | Shqip | OK | ?p | ja |
-| 91 | Tropoja | Shqip | OK | 1080p | – |
-| 92 | Vizion Plus | Shqip | OK | 1080p | ja |
-| 93 | Fieri Tv | Shqip | OK | 720p | – |
-| 94 | RTK 3 | Kosova | OK | 720p | ja |
-| 95 | Kohavision | Kosova | OK | ?p | – |
-| 96 | RTV21 | Kosova | OK | ?p | ja |
-| 97 | T7 | Kosova | OK | 720p | ja |
-| 98 | TV Arta | Kosova | OK | 720p | ja |
-| 99 | TV Syri | Kosova | OK | 720p | ja |
-| 100 | Al Quran Al Kareem TV | Islam | OK | 1080p | – |
+| 8 | DELUXE MUSIC DANCE BY KONTOR | Deutsch | OK | 360p | ja |
+| 9 | DELUXE MUSIC RAP | Deutsch | OK | 1080p | ja |
+| 10 | HR | Deutsch | OK | 1080p | ja |
+| 11 | KiKa | Deutsch | OK | 1080p | ja |
+| 12 | MDR Sachsen | Deutsch | geo (in DE ok) | ?p | ja |
+| 13 | MDR Sachsen-Anhalt | Deutsch | geo (in DE ok) | ?p | ja |
+| 14 | MDR Thüringen | Deutsch | geo (in DE ok) | ?p | ja |
+| 15 | NDR Hamburg | Deutsch | OK | 1080p | ja |
+| 16 | NDR International | Deutsch | OK | 1080p | ja |
+| 17 | NDR Mecklenburg-Vorpommern | Deutsch | OK | 1080p | ja |
+| 18 | NDR Niedersachsen | Deutsch | OK | 1080p | ja |
+| 19 | NDR Schleswig-Holstein | Deutsch | OK | 1080p | ja |
+| 20 | ONE | Deutsch | geo (in DE ok) | ?p | ja |
+| 21 | Phoenix | Deutsch | geo (in DE ok) | ?p | ja |
+| 22 | Radio Bremen | Deutsch | geo (in DE ok) | ?p | – |
+| 23 | RBB Berlin | Deutsch | geo (in DE ok) | ?p | ja |
+| 24 | RBB Brandenburg | Deutsch | geo (in DE ok) | ?p | ja |
+| 25 | SR | Deutsch | OK | 720p | ja |
+| 26 | SWR Baden-Württemberg | Deutsch | geo (in DE ok) | ?p | ja |
+| 27 | SWR Rheinland-Pfalz | Deutsch | geo (in DE ok) | ?p | ja |
+| 28 | Tagesschau24 | Deutsch | OK | 720p | ja |
+| 29 | WDR | Deutsch | OK | 720p | ja |
+| 30 | Welt | Deutsch | geo (in DE ok) | ?p | ja |
+| 31 | ZDF | Deutsch | geo (in DE ok) | ?p | ja |
+| 32 | ZDFinfo | Deutsch | geo (in DE ok) | ?p | ja |
+| 33 | ZDFneo | Deutsch | geo (in DE ok) | ?p | ja |
+| 34 | Deluxe Dance | Deutsch | OK | 360p | – |
+| 35 | Dokusat | Deutsch | OK | 1080p | ja |
+| 36 | MagentaMusik 360 | Deutsch | geo (in DE ok) | ?p | – |
+| 37 | MDR Fernsehen | Deutsch | geo (in DE ok) | ?p | ja |
+| 38 | Nachrichten 360 | Deutsch | OK | 1080p | – |
+| 39 | NDR Fernsehen | Deutsch | OK | 1080p | ja |
+| 40 | Red Bull TV DE | Deutsch | OK | 1080p | – |
+| 41 | Terra Mater WILD | Deutsch | OK | 1080p | – |
+| 42 | Volksmusik TV | Deutsch | OK | 1080p | – |
+| 43 | Welt der Wunder TV | Deutsch | OK | 1080p | ja |
+| 44 | TRT 1 | Türkçe | geo (in DE ok) | ?p | ja |
+| 45 | TRT 2 | Türkçe | geo (in DE ok) | ?p | ja |
+| 46 | TRT Arabi | Türkçe | OK | 1440p | ja |
+| 47 | TRT Avaz | Türkçe | OK | 1440p | ja |
+| 48 | TRT Haber | Türkçe | OK | 1440p | ja |
+| 49 | TRT Kurdî | Türkçe | OK | 1440p | ja |
+| 50 | TRT Müzik | Türkçe | OK | 1440p | ja |
+| 51 | TRT Spor | Türkçe | geo (in DE ok) | ?p | ja |
+| 52 | TRT Spor 2 | Türkçe | geo (in DE ok) | ?p | – |
+| 53 | TRT Türk | Türkçe | OK | 1440p | ja |
+| 54 | TRT World | Türkçe | OK | 1440p | ja |
+| 55 | TRT Çocuk | Türkçe | geo (in DE ok) | ?p | ja |
+| 56 | A Haber | Türkçe | OK | 1080p | ja |
+| 57 | A Spor SD | Türkçe | OK | 1080p | – |
+| 58 | A2TV | Türkçe | Fehler 2x: TimeoutError | ?p | – |
+| 59 | Cine 1 | Türkçe | OK | 1080p | – |
+| 60 | CNBC-e | Türkçe | OK | 1080p | ja |
+| 61 | Dream Turk | Türkçe | OK | ?p | ja |
+| 62 | Ekoturk | Türkçe | OK | 720p | ja |
+| 63 | Euro D | Türkçe | OK | ?p | ja |
+| 64 | Flash Haber TV | Türkçe | OK | 1080p | ja |
+| 65 | Halk TV SD | Türkçe | OK | 1080p | – |
+| 66 | HTSpor TV | Türkçe | OK | 1080p | ja |
+| 67 | Kanal D | Türkçe | OK | 1080p | ja |
+| 68 | Kral Pop TV | Türkçe | geo (in DE ok) | ?p | – |
+| 69 | Minika Cocuk | Türkçe | OK | 720p | ja |
+| 70 | Minika Go | Türkçe | OK | 720p | ja |
+| 71 | NOW | Türkçe | Fehler 2x: TimeoutError | ?p | ja |
+| 72 | NTV | Türkçe | OK | 1080p | ja |
+| 73 | Number 1 Ask | Türkçe | OK | 720p | – |
+| 74 | Number 1 Damar | Türkçe | OK | 720p | – |
+| 75 | Number 1 Dance | Türkçe | OK | 720p | – |
+| 76 | Number 1 TV | Türkçe | OK | ?p | ja |
+| 77 | Power TV | Türkçe | OK | 1080p | ja |
+| 78 | Star TV | Türkçe | OK | ?p | ja |
+| 79 | TBMM TV | Türkçe | OK | ?p | – |
+| 80 | TGRT Haber | Türkçe | OK | ?p | ja |
+| 81 | TJK TV | Türkçe | OK | 1080p | – |
+| 82 | TRT Belgesel | Türkçe | geo (in DE ok) | ?p | ja |
+| 83 | TRT Diyanet Cocuk | Türkçe | OK | 1440p | ja |
+| 84 | TRT Genc | Türkçe | OK | 1440p | ja |
+| 85 | TRT Spor Yildiz | Türkçe | OK | 1440p | ja |
+| 86 | TV 264 | Türkçe | OK | 1080p | – |
+| 87 | TV8 | Türkçe | OK | 1080p | ja |
+| 88 | AlbKanale Music TV | Shqip | OK | 1080p | – |
+| 89 | CNA | Shqip | OK | ?p | – |
+| 90 | News 24 | Shqip | OK | 1080p | – |
+| 91 | Ora News | Shqip | OK | ?p | – |
+| 92 | Syri | Shqip | OK | ?p | ja |
+| 93 | Tropoja | Shqip | OK | 1080p | – |
+| 94 | Vizion Plus | Shqip | OK | 1080p | ja |
+| 95 | Fieri Tv | Shqip | OK | 720p | – |
+| 96 | RTK 3 | Kosova | OK | 720p | ja |
+| 97 | Kohavision | Kosova | OK | ?p | – |
+| 98 | RTV21 | Kosova | OK | ?p | ja |
+| 99 | TV Arta | Kosova | OK | 720p | ja |
+| 100 | TV Syri | Kosova | OK | 720p | ja |
 | 101 | Diyanet TV | Islam | OK | 1080p | ja |
 | 102 | Iqraa Africa & Europe | Islam | OK | 1080p | – |
 | 103 | Iqraa Quran | Islam | OK | 1080p | – |
@@ -148,21 +148,21 @@
 
 ## Vorübergehend entfernt
 
-- DELUXE MUSIC DANCE BY KONTOR (Deutsch): 1x HTTP 404
-- SCHLAGER DELUXE (Deutsch): 19x HTTP 404
-- Deluxe Dance (Deutsch): 1x HTTP 404
-- TRT Belgesel (Türkçe): 10x HTTP 503
-- 24 TV (Türkçe): 7x HTTP 404
-- ATV (Türkçe): 4x TimeoutError
-- GZT (Türkçe): 11x HTTP 404
-- Kanal 7 (Türkçe): 11x URLError
-- Kanal Hayat (Türkçe): 11x URLError
-- Tele 1 (Türkçe): 3x HTTP 404
-- TV 4 (Türkçe): 7x HTTP 404
-- TVNET (Türkçe): 11x HTTP 404
-- Al Sunnah Al Nabawiyah TV (Islam): 2x HTTP 404
-- Kanali 7 (Shqip): 19x HTTP 404
-- A2 CNN Albania (Shqip): 19x URLError
-- TV Apollon (Shqip): 12x URLError
-- Hamburg 1 (Regional): 11x URLError
-- Tide TV (Regional): 11x URLError
+- SCHLAGER DELUXE (Deutsch): 20x HTTP 404
+- TRT Belgesel (Türkçe): 11x HTTP 503
+- 24 TV (Türkçe): 8x HTTP 404
+- ATV (Türkçe): 5x TimeoutError
+- GZT (Türkçe): 12x HTTP 404
+- Kanal 7 (Türkçe): 12x URLError
+- Kanal Hayat (Türkçe): 12x URLError
+- Tele 1 (Türkçe): 4x HTTP 404
+- TV 4 (Türkçe): 8x HTTP 404
+- TVNET (Türkçe): 12x HTTP 404
+- Al Quran Al Kareem TV (Islam): 1x HTTP 404
+- Al Sunnah Al Nabawiyah TV (Islam): 3x HTTP 404
+- Kanali 7 (Shqip): 20x HTTP 404
+- A2 CNN Albania (Shqip): 20x URLError
+- TV Apollon (Shqip): 13x URLError
+- T7 (Kosova): 1x HTTP 404
+- Hamburg 1 (Regional): 12x URLError
+- Tide TV (Regional): 12x URLError
