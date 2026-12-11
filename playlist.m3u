@@ -115,169 +115,173 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 tvg-id="A2TV.tr" tvg-chno="58" tvg-name="A2TV" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png" group-title="Türkçe",A2TV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
-#EXTINF:-1 tvg-id="Cine1.tr" tvg-chno="59" tvg-name="Cine 1" tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png" group-title="Türkçe",Cine 1
+#EXTINF:-1 tvg-id="ATV.tr" tvg-chno="59" tvg-name="ATV" tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="Türkçe",ATV
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+#EXTINF:-1 tvg-id="Cine1.tr" tvg-chno="60" tvg-name="Cine 1" tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png" group-title="Türkçe",Cine 1
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
-#EXTINF:-1 tvg-id="CNBCe.tr" tvg-chno="60" tvg-name="CNBC-e" tvg-logo="https://s.cnbce.com/dist/images/logo-nav.png" group-title="Türkçe",CNBC-e
+#EXTINF:-1 tvg-id="CNBCe.tr" tvg-chno="61" tvg-name="CNBC-e" tvg-logo="https://s.cnbce.com/dist/images/logo-nav.png" group-title="Türkçe",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-#EXTINF:-1 tvg-id="DreamTurk.tr" tvg-chno="61" tvg-name="Dream Turk" tvg-logo="https://i.imgur.com/vJ8VaZi.png" group-title="Türkçe",Dream Turk
+#EXTINF:-1 tvg-id="DreamTurk.tr" tvg-chno="62" tvg-name="Dream Turk" tvg-logo="https://i.imgur.com/vJ8VaZi.png" group-title="Türkçe",Dream Turk
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
-#EXTINF:-1 tvg-id="Ekoturk.tr" tvg-chno="62" tvg-name="Ekoturk" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/5ffc18c6cfef0b15933a8b65" group-title="Türkçe",Ekoturk
+#EXTINF:-1 tvg-id="Ekoturk.tr" tvg-chno="63" tvg-name="Ekoturk" tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/5ffc18c6cfef0b15933a8b65" group-title="Türkçe",Ekoturk
 https://cdn.ekoturk.net/hls/master.m3u8
-#EXTINF:-1 tvg-id="EuroD.tr" tvg-chno="63" tvg-name="Euro D" tvg-logo="https://i.imgur.com/x9kHsXo.png" group-title="Türkçe",Euro D
+#EXTINF:-1 tvg-id="EuroD.tr" tvg-chno="64" tvg-name="Euro D" tvg-logo="https://i.imgur.com/x9kHsXo.png" group-title="Türkçe",Euro D
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
-#EXTINF:-1 tvg-id="FlashHaberTV.tr" tvg-chno="64" tvg-name="Flash Haber TV" tvg-logo="" group-title="Türkçe",Flash Haber TV
+#EXTINF:-1 tvg-id="FlashHaberTV.tr" tvg-chno="65" tvg-name="Flash Haber TV" tvg-logo="" group-title="Türkçe",Flash Haber TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="HalkTV.tr" tvg-chno="65" tvg-name="Halk TV SD" tvg-logo="https://i.imgur.com/xM0HA30.png" group-title="Türkçe",Halk TV SD
+#EXTINF:-1 tvg-id="HalkTV.tr" tvg-chno="66" tvg-name="Halk TV SD" tvg-logo="https://i.imgur.com/xM0HA30.png" group-title="Türkçe",Halk TV SD
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
-#EXTINF:-1 tvg-id="HTSporTV.tr" tvg-chno="66" tvg-name="HTSpor TV" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Türkçe",HTSpor TV
+#EXTINF:-1 tvg-id="HTSporTV.tr" tvg-chno="67" tvg-name="HTSpor TV" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Türkçe",HTSpor TV
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
-#EXTINF:-1 tvg-id="KanalD.tr" tvg-chno="67" tvg-name="Kanal D" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="Türkçe",Kanal D
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-chno="68" tvg-name="Kanal D" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="Türkçe",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
-#EXTINF:-1 tvg-id="KralPopTV.tr" tvg-chno="68" tvg-name="Kral Pop TV" tvg-logo="https://i.imgur.com/ch365lh.png" group-title="Türkçe",Kral Pop TV
+#EXTINF:-1 tvg-id="KralPopTV.tr" tvg-chno="69" tvg-name="Kral Pop TV" tvg-logo="https://i.imgur.com/ch365lh.png" group-title="Türkçe",Kral Pop TV
 https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
-#EXTINF:-1 tvg-id="MinikaCocuk.tr" tvg-chno="69" tvg-name="Minika Cocuk" tvg-logo="https://i.imgur.com/VCywMTv.png" group-title="Türkçe",Minika Cocuk
+#EXTINF:-1 tvg-id="MinikaCocuk.tr" tvg-chno="70" tvg-name="Minika Cocuk" tvg-logo="https://i.imgur.com/VCywMTv.png" group-title="Türkçe",Minika Cocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-#EXTINF:-1 tvg-id="MinikaGo.tr" tvg-chno="70" tvg-name="Minika Go" tvg-logo="https://i.imgur.com/qIoipDq.png" group-title="Türkçe",Minika Go
+#EXTINF:-1 tvg-id="MinikaGo.tr" tvg-chno="71" tvg-name="Minika Go" tvg-logo="https://i.imgur.com/qIoipDq.png" group-title="Türkçe",Minika Go
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
-#EXTINF:-1 tvg-id="NOW.tr" tvg-chno="71" tvg-name="NOW" tvg-logo="https://i.imgur.com/5EYjWK7.png" group-title="Türkçe",NOW
+#EXTINF:-1 tvg-id="NOW.tr" tvg-chno="72" tvg-name="NOW" tvg-logo="https://i.imgur.com/5EYjWK7.png" group-title="Türkçe",NOW
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
-#EXTINF:-1 tvg-id="NTV.tr" tvg-chno="72" tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="Türkçe",NTV
+#EXTINF:-1 tvg-id="NTV.tr" tvg-chno="73" tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="Türkçe",NTV
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
-#EXTINF:-1 tvg-id="Number1Ask.tr" tvg-chno="73" tvg-name="Number 1 Ask" tvg-logo="https://i.imgur.com/slwbux7.png" group-title="Türkçe",Number 1 Ask
+#EXTINF:-1 tvg-id="Number1Ask.tr" tvg-chno="74" tvg-name="Number 1 Ask" tvg-logo="https://i.imgur.com/slwbux7.png" group-title="Türkçe",Number 1 Ask
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
-#EXTINF:-1 tvg-id="Number1Damar.tr" tvg-chno="74" tvg-name="Number 1 Damar" tvg-logo="https://i.imgur.com/rYtbAGZ.png" group-title="Türkçe",Number 1 Damar
+#EXTINF:-1 tvg-id="Number1Damar.tr" tvg-chno="75" tvg-name="Number 1 Damar" tvg-logo="https://i.imgur.com/rYtbAGZ.png" group-title="Türkçe",Number 1 Damar
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
-#EXTINF:-1 tvg-id="Number1Dance.tr" tvg-chno="75" tvg-name="Number 1 Dance" tvg-logo="https://i.imgur.com/ZM4PSyq.png" group-title="Türkçe",Number 1 Dance
+#EXTINF:-1 tvg-id="Number1Dance.tr" tvg-chno="76" tvg-name="Number 1 Dance" tvg-logo="https://i.imgur.com/ZM4PSyq.png" group-title="Türkçe",Number 1 Dance
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
-#EXTINF:-1 tvg-id="Number1TV.tr" tvg-chno="76" tvg-name="Number 1 TV" tvg-logo="https://i.imgur.com/02cDIBi.png" group-title="Türkçe",Number 1 TV
+#EXTINF:-1 tvg-id="Number1TV.tr" tvg-chno="77" tvg-name="Number 1 TV" tvg-logo="https://i.imgur.com/02cDIBi.png" group-title="Türkçe",Number 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PowerTV.tr" tvg-chno="77" tvg-name="Power TV" tvg-logo="https://i.imgur.com/XSL1gd7.png" group-title="Türkçe",Power TV
+#EXTINF:-1 tvg-id="PowerTV.tr" tvg-chno="78" tvg-name="Power TV" tvg-logo="https://i.imgur.com/XSL1gd7.png" group-title="Türkçe",Power TV
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="StarTV.tr" tvg-chno="78" tvg-name="Star TV" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="Türkçe",Star TV
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-chno="79" tvg-name="Star TV" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="Türkçe",Star TV
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
-#EXTINF:-1 tvg-id="TBMMTV.tr" tvg-chno="79" tvg-name="TBMM TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/TBMM_TV_logo.svg/960px-TBMM_TV_logo.svg.png" group-title="Türkçe",TBMM TV
+#EXTINF:-1 tvg-id="TBMMTV.tr" tvg-chno="80" tvg-name="TBMM TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/TBMM_TV_logo.svg/960px-TBMM_TV_logo.svg.png" group-title="Türkçe",TBMM TV
 https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
-#EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-chno="80" tvg-name="TGRT Haber" tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="Türkçe",TGRT Haber
+#EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-chno="81" tvg-name="TGRT Haber" tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="Türkçe",TGRT Haber
 https://canli.tgrthaber.com/tgrt.m3u8
-#EXTINF:-1 tvg-id="TJKTV.tr" tvg-chno="81" tvg-name="TJK TV" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Türkçe",TJK TV
+#EXTINF:-1 tvg-id="TJKTV.tr" tvg-chno="82" tvg-name="TJK TV" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Türkçe",TJK TV
 https://tjktv-live.tjk.org/tjktv.m3u8
-#EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-chno="82" tvg-name="TRT Belgesel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="Türkçe",TRT Belgesel
+#EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-chno="83" tvg-name="TRT Belgesel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="Türkçe",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr" tvg-chno="83" tvg-name="TRT Diyanet Cocuk" tvg-logo="https://i.imgur.com/8PmXz9t.png" group-title="Türkçe",TRT Diyanet Cocuk
+#EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr" tvg-chno="84" tvg-name="TRT Diyanet Cocuk" tvg-logo="https://i.imgur.com/8PmXz9t.png" group-title="Türkçe",TRT Diyanet Cocuk
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTGenc.tr" tvg-chno="84" tvg-name="TRT Genc" tvg-logo="https://i.imgur.com/fCHQYWS.png" group-title="Türkçe",TRT Genc
+#EXTINF:-1 tvg-id="TRTGenc.tr" tvg-chno="85" tvg-name="TRT Genc" tvg-logo="https://i.imgur.com/fCHQYWS.png" group-title="Türkçe",TRT Genc
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-chno="85" tvg-name="TRT Spor Yildiz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/960px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png" group-title="Türkçe",TRT Spor Yildiz
+#EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-chno="86" tvg-name="TRT Spor Yildiz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/960px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png" group-title="Türkçe",TRT Spor Yildiz
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
-#EXTINF:-1 tvg-id="TV264.tr" tvg-chno="86" tvg-name="TV 264" tvg-logo="https://i.imgur.com/tudXdOZ.png" group-title="Türkçe",TV 264
+#EXTINF:-1 tvg-id="TV264.tr" tvg-chno="87" tvg-name="TV 264" tvg-logo="https://i.imgur.com/tudXdOZ.png" group-title="Türkçe",TV 264
 https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TV8.tr" tvg-chno="87" tvg-name="TV8" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" group-title="Türkçe",TV8
+#EXTINF:-1 tvg-id="TV8.tr" tvg-chno="88" tvg-name="TV8" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png" group-title="Türkçe",TV8
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
-#EXTINF:-1 tvg-id="AlbKanaleMusicTV.al" tvg-chno="88" tvg-name="AlbKanale Music TV" tvg-logo="https://i.imgur.com/JdKxscs.png" group-title="Shqip",AlbKanale Music TV
+#EXTINF:-1 tvg-id="AlbKanaleMusicTV.al" tvg-chno="89" tvg-name="AlbKanale Music TV" tvg-logo="https://i.imgur.com/JdKxscs.png" group-title="Shqip",AlbKanale Music TV
 https://albportal.net/albkanalemusic.m3u8
-#EXTINF:-1 tvg-id="CNA.al" tvg-chno="89" tvg-name="CNA" tvg-logo="https://i.imgur.com/X3ukD5t.png" group-title="Shqip",CNA
+#EXTINF:-1 tvg-id="CNA.al" tvg-chno="90" tvg-name="CNA" tvg-logo="https://i.imgur.com/X3ukD5t.png" group-title="Shqip",CNA
 https://live1.mediadesk.al/cnatvlive.m3u8
-#EXTINF:-1 tvg-id="News24.al" tvg-chno="90" tvg-name="News 24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/News_24_%28Albania%29.svg/960px-News_24_%28Albania%29.svg.png" group-title="Shqip",News 24
+#EXTINF:-1 tvg-id="News24.al" tvg-chno="91" tvg-name="News 24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/News_24_%28Albania%29.svg/960px-News_24_%28Albania%29.svg.png" group-title="Shqip",News 24
 https://tv.balkanweb.com/news24/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="OraNews.al" tvg-chno="91" tvg-name="Ora News" tvg-logo="https://i.imgur.com/ILZY5bJ.png" group-title="Shqip",Ora News
+#EXTINF:-1 tvg-id="OraNews.al" tvg-chno="92" tvg-name="Ora News" tvg-logo="https://i.imgur.com/ILZY5bJ.png" group-title="Shqip",Ora News
 https://live1.mediadesk.al/oranews.m3u8
-#EXTINF:-1 tvg-id="Syri.al" tvg-chno="92" tvg-name="Syri" tvg-logo="https://i.imgur.com/4zVyj1M.png" group-title="Shqip",Syri
+#EXTINF:-1 tvg-id="Syri.al" tvg-chno="93" tvg-name="Syri" tvg-logo="https://i.imgur.com/4zVyj1M.png" group-title="Shqip",Syri
 https://stream.syritv.al/live/syritv/playlist.m3u8
-#EXTINF:-1 tvg-id="TropojaTelevizion.al" tvg-chno="93" tvg-name="Tropoja" tvg-logo="https://i.imgur.com/D3hNOVS.png" group-title="Shqip",Tropoja
+#EXTINF:-1 tvg-id="TropojaTelevizion.al" tvg-chno="94" tvg-name="Tropoja" tvg-logo="https://i.imgur.com/D3hNOVS.png" group-title="Shqip",Tropoja
 https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="VizionPlus.al" tvg-chno="94" tvg-name="Vizion Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/500px-Vizion_Plus.svg.png" group-title="Shqip",Vizion Plus
+#EXTINF:-1 tvg-id="VizionPlus.al" tvg-chno="95" tvg-name="Vizion Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/500px-Vizion_Plus.svg.png" group-title="Shqip",Vizion Plus
 https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
-#EXTINF:-1 tvg-id="FieriTv.al" tvg-chno="95" tvg-name="Fieri Tv" tvg-logo="https://raw.githubusercontent.com/biptv/fieri-tv-logo/main/120.png" group-title="Shqip",Fieri Tv
+#EXTINF:-1 tvg-id="FieriTv.al" tvg-chno="96" tvg-name="Fieri Tv" tvg-logo="https://raw.githubusercontent.com/biptv/fieri-tv-logo/main/120.png" group-title="Shqip",Fieri Tv
 https://live.fieritv.com/hls/fieritv/index.m3u8
-#EXTINF:-1 tvg-id="RTK3.xk" tvg-chno="96" tvg-name="RTK 3" tvg-logo="https://i.imgur.com/Ut9VcT3.png" group-title="Kosova",RTK 3
+#EXTINF:-1 tvg-id="RTK3.xk" tvg-chno="97" tvg-name="RTK 3" tvg-logo="https://i.imgur.com/Ut9VcT3.png" group-title="Kosova",RTK 3
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8
-#EXTINF:-1 tvg-id="Kohavision.xk" tvg-chno="97" tvg-name="Kohavision" tvg-logo="https://i.imgur.com/LOi9yma.png" group-title="Kosova",Kohavision
+#EXTINF:-1 tvg-id="Kohavision.xk" tvg-chno="98" tvg-name="Kohavision" tvg-logo="https://i.imgur.com/LOi9yma.png" group-title="Kosova",Kohavision
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/tracks-v4a1/mono.m3u8
-#EXTINF:-1 tvg-id="RTV21.xk" tvg-chno="98" tvg-name="RTV21" tvg-logo="https://i.imgur.com/AqQltGh.png" group-title="Kosova",RTV21
+#EXTINF:-1 tvg-id="RTV21.xk" tvg-chno="99" tvg-name="RTV21" tvg-logo="https://i.imgur.com/AqQltGh.png" group-title="Kosova",RTV21
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/tracks-v2a1/mono.m3u8
-#EXTINF:-1 tvg-id="TVArta.xk" tvg-chno="99" tvg-name="TV Arta" tvg-logo="https://i.imgur.com/MAhJkK9.png" group-title="Kosova",TV Arta
+#EXTINF:-1 tvg-id="TVArta.xk" tvg-chno="100" tvg-name="TV Arta" tvg-logo="https://i.imgur.com/MAhJkK9.png" group-title="Kosova",TV Arta
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
-#EXTINF:-1 tvg-id="TVSyri.xk" tvg-chno="100" tvg-name="TV Syri" tvg-logo="https://i.imgur.com/ZQuFosn.png" group-title="Kosova",TV Syri
+#EXTINF:-1 tvg-id="TVSyri.xk" tvg-chno="101" tvg-name="TV Syri" tvg-logo="https://i.imgur.com/ZQuFosn.png" group-title="Kosova",TV Syri
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/xej-xnb-ba0-kup/index.m3u8
-#EXTINF:-1 tvg-id="DiyanetTV.tr" tvg-chno="101" tvg-name="Diyanet TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/960px-Diyanet_TV_logo.svg.png" group-title="Islam",Diyanet TV
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-chno="102" tvg-name="Al Quran Al Kareem TV" tvg-logo="https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png" group-title="Islam",Al Quran Al Kareem TV
+http://m.live.net.sa:1935/live/quran/gmswf.m3u8
+#EXTINF:-1 tvg-id="DiyanetTV.tr" tvg-chno="103" tvg-name="Diyanet TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/960px-Diyanet_TV_logo.svg.png" group-title="Islam",Diyanet TV
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="IqraaAfricaEurope.sa" tvg-chno="102" tvg-name="Iqraa Africa & Europe" tvg-logo="https://i.imgur.com/nUlZvSe.png" group-title="Islam",Iqraa Africa & Europe
+#EXTINF:-1 tvg-id="IqraaAfricaEurope.sa" tvg-chno="104" tvg-name="Iqraa Africa & Europe" tvg-logo="https://i.imgur.com/nUlZvSe.png" group-title="Islam",Iqraa Africa & Europe
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
-#EXTINF:-1 tvg-id="IqraaQuran.sa" tvg-chno="103" tvg-name="Iqraa Quran" tvg-logo="https://i.imgur.com/HPVsIa4.png" group-title="Islam",Iqraa Quran
+#EXTINF:-1 tvg-id="IqraaQuran.sa" tvg-chno="105" tvg-name="Iqraa Quran" tvg-logo="https://i.imgur.com/HPVsIa4.png" group-title="Islam",Iqraa Quran
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
-#EXTINF:-1 tvg-id="LalegulTV.tr" tvg-chno="104" tvg-name="Lalegul TV" tvg-logo="https://i.imgur.com/wwCysFs.png" group-title="Islam",Lalegul TV
+#EXTINF:-1 tvg-id="LalegulTV.tr" tvg-chno="106" tvg-name="Lalegul TV" tvg-logo="https://i.imgur.com/wwCysFs.png" group-title="Islam",Lalegul TV
 https://lbl.netmedya.net/hls/lalegultv.m3u8
-#EXTINF:-1 tvg-id="QatarTVTheHolyQuran.qa" tvg-chno="105" tvg-name="Qatar TV The Holy Quran" tvg-logo="https://www.qmc.qa/img/LiveChannels/1ca67a44-9290-4b2a-8a16-d8c6e2260816.jpg" group-title="Islam",Qatar TV The Holy Quran
+#EXTINF:-1 tvg-id="QatarTVTheHolyQuran.qa" tvg-chno="107" tvg-name="Qatar TV The Holy Quran" tvg-logo="https://www.qmc.qa/img/LiveChannels/1ca67a44-9290-4b2a-8a16-d8c6e2260816.jpg" group-title="Islam",Qatar TV The Holy Quran
 https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
-#EXTINF:-1 tvg-id="Naruto.us" tvg-chno="106" tvg-name="Naruto" tvg-logo="https://i.imgur.com/M8X3Kvc.png" group-title="Anime",Naruto
+#EXTINF:-1 tvg-id="Naruto.us" tvg-chno="108" tvg-name="Naruto" tvg-logo="https://i.imgur.com/M8X3Kvc.png" group-title="Anime",Naruto
 https://d21vn5eki5qsdi.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="RetroCrush.us" tvg-chno="107" tvg-name="RetroCrush" tvg-logo="https://i.imgur.com/M40b4YI.png" group-title="Anime",RetroCrush
+#EXTINF:-1 tvg-id="RetroCrush.us" tvg-chno="109" tvg-name="RetroCrush" tvg-logo="https://i.imgur.com/M40b4YI.png" group-title="Anime",RetroCrush
 https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="SonicTV.us" tvg-chno="108" tvg-name="Sonic TV" tvg-logo="https://i.imgur.com/TKhRlrR.png" group-title="Anime",Sonic TV
+#EXTINF:-1 tvg-id="SonicTV.us" tvg-chno="110" tvg-name="Sonic TV" tvg-logo="https://i.imgur.com/TKhRlrR.png" group-title="Anime",Sonic TV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260
-#EXTINF:-1 tvg-id="YuGiOh.us" tvg-chno="109" tvg-name="Yu-Gi-Oh!" tvg-logo="https://i.imgur.com/Tl6aW2u.png" group-title="Anime",Yu-Gi-Oh!
+#EXTINF:-1 tvg-id="YuGiOh.us" tvg-chno="111" tvg-name="Yu-Gi-Oh!" tvg-logo="https://i.imgur.com/Tl6aW2u.png" group-title="Anime",Yu-Gi-Oh!
 https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8
-#EXTINF:-1 tvg-id="GrjngoWesternMovies.de" tvg-chno="110" tvg-name="Grjngo Western Movies" tvg-logo="https://i.imgur.com/wFqhK3p.png" group-title="Filme",Grjngo Western Movies
+#EXTINF:-1 tvg-id="GrjngoWesternMovies.de" tvg-chno="112" tvg-name="Grjngo Western Movies" tvg-logo="https://i.imgur.com/wFqhK3p.png" group-title="Filme",Grjngo Western Movies
 https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ZeeOne.uk" tvg-chno="111" tvg-name="Zee One German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="Serien",Zee One German
+#EXTINF:-1 tvg-id="ZeeOne.uk" tvg-chno="113" tvg-name="Zee One German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="Serien",Zee One German
 https://e4955b54.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVPbmVfSExT/playlist.m3u8
-#EXTINF:-1 tvg-id="AdventureEarth.de" tvg-chno="112" tvg-name="Adventure Earth" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" group-title="Dokus",Adventure Earth
+#EXTINF:-1 tvg-id="AdventureEarth.de" tvg-chno="114" tvg-name="Adventure Earth" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" group-title="Dokus",Adventure Earth
 https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
-#EXTINF:-1 tvg-id="AutenticHistory.de" tvg-chno="113" tvg-name="Autentic History" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png" group-title="Dokus",Autentic History
+#EXTINF:-1 tvg-id="AutenticHistory.de" tvg-chno="115" tvg-name="Autentic History" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png" group-title="Dokus",Autentic History
 https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
-#EXTINF:-1 tvg-id="AutenticTravel.de" tvg-chno="114" tvg-name="Autentic Travel" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png" group-title="Dokus",Autentic Travel
+#EXTINF:-1 tvg-id="AutenticTravel.de" tvg-chno="116" tvg-name="Autentic Travel" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png" group-title="Dokus",Autentic Travel
 https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8
-#EXTINF:-1 tvg-id="LoveThePlanet.es" tvg-chno="115" tvg-name="Love The Planet DE" tvg-logo="https://i.imgur.com/RBcD49X.png" group-title="Dokus",Love The Planet DE
+#EXTINF:-1 tvg-id="LoveThePlanet.es" tvg-chno="117" tvg-name="Love The Planet DE" tvg-logo="https://i.imgur.com/RBcD49X.png" group-title="Dokus",Love The Planet DE
 https://amg01821-amg01821c12-rlaxx-gb-10461.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-chno="116" tvg-name="FIFA+ German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Sport",FIFA+ German
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-chno="118" tvg-name="FIFA+ German" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Sport",FIFA+ German
 https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="HorseCountryTV.uk" tvg-chno="117" tvg-name="Horse & Country TV" tvg-logo="https://i.imgur.com/1x6zYZr.png" group-title="Sport",Horse & Country TV
+#EXTINF:-1 tvg-id="HorseCountryTV.uk" tvg-chno="119" tvg-name="Horse & Country TV" tvg-logo="https://i.imgur.com/1x6zYZr.png" group-title="Sport",Horse & Country TV
 https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
-#EXTINF:-1 tvg-id="MoreThanSportsTV.de" tvg-chno="118" tvg-name="More Than Sports TV" tvg-logo="https://i.imgur.com/SLrjImc.png" group-title="Sport",More Than Sports TV
+#EXTINF:-1 tvg-id="MoreThanSportsTV.de" tvg-chno="120" tvg-name="More Than Sports TV" tvg-logo="https://i.imgur.com/SLrjImc.png" group-title="Sport",More Than Sports TV
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
-#EXTINF:-1 tvg-id="Strongman.us" tvg-chno="119" tvg-name="Strongman" tvg-logo="https://i.imgur.com/bVQBF6R.png" group-title="Sport",Strongman
+#EXTINF:-1 tvg-id="Strongman.us" tvg-chno="121" tvg-name="Strongman" tvg-logo="https://i.imgur.com/bVQBF6R.png" group-title="Sport",Strongman
 https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="WorldofFreesports.de" tvg-chno="120" tvg-name="World of Freesports" tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="Sport",World of Freesports
+#EXTINF:-1 tvg-id="WorldofFreesports.de" tvg-chno="122" tvg-name="World of Freesports" tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="Sport",World of Freesports
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="AlexBerlin.de" tvg-chno="121" tvg-name="Alex Berlin" tvg-logo="https://i.imgur.com/eTmHk4e.png" group-title="Regional",Alex Berlin
+#EXTINF:-1 tvg-id="AlexBerlin.de" tvg-chno="123" tvg-name="Alex Berlin" tvg-logo="https://i.imgur.com/eTmHk4e.png" group-title="Regional",Alex Berlin
 https://alex-stream.rosebud-media.de/bounce/alexlivetv50.smil/index.m3u8
-#EXTINF:-1 tvg-id="AllgauTV.de" tvg-chno="122" tvg-name="Allgau TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Allg%C3%A4u_TV_Logo_%282021%29.svg/960px-Allg%C3%A4u_TV_Logo_%282021%29.svg.png" group-title="Regional",Allgau TV
+#EXTINF:-1 tvg-id="AllgauTV.de" tvg-chno="124" tvg-name="Allgau TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Allg%C3%A4u_TV_Logo_%282021%29.svg/960px-Allg%C3%A4u_TV_Logo_%282021%29.svg.png" group-title="Regional",Allgau TV
 https://stream01.welocal.stream/stream/fhd-allgaeutv_25679/ngrp:stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="AugsburgTV.de" tvg-chno="123" tvg-name="Augsburg TV" tvg-logo="https://i.imgur.com/27AKMUL.png" group-title="Regional",Augsburg TV
+#EXTINF:-1 tvg-id="AugsburgTV.de" tvg-chno="125" tvg-name="Augsburg TV" tvg-logo="https://i.imgur.com/27AKMUL.png" group-title="Regional",Augsburg TV
 https://stream02.welocal.stream/stream/fhd-augsburgtv_104951/ngrp:stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="NiederbayernTV.de" tvg-chno="124" tvg-name="Niederbayern TV" tvg-logo="https://i.imgur.com/9uaMgTk.png" group-title="Regional",Niederbayern TV
+#EXTINF:-1 tvg-id="NiederbayernTV.de" tvg-chno="126" tvg-name="Niederbayern TV" tvg-logo="https://i.imgur.com/9uaMgTk.png" group-title="Regional",Niederbayern TV
 https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/index.m3u8
-#EXTINF:-1 tvg-id="NiederbayernTVDeggendorfStraubing.de" tvg-chno="125" tvg-name="Niederbayern TV Deggendorf & Straubing" tvg-logo="https://i.imgur.com/mAaIh3C.png" group-title="Regional",Niederbayern TV Deggendorf & Straubing
+#EXTINF:-1 tvg-id="NiederbayernTVDeggendorfStraubing.de" tvg-chno="127" tvg-name="Niederbayern TV Deggendorf & Straubing" tvg-logo="https://i.imgur.com/mAaIh3C.png" group-title="Regional",Niederbayern TV Deggendorf & Straubing
 https://stream03.welocal.stream/stream/fhd-nbydeggendorf_99148/ngrp:stream_all/index.m3u8
-#EXTINF:-1 tvg-id="NiederbayernTVLandshut.de" tvg-chno="126" tvg-name="Niederbayern TV Landshut" tvg-logo="https://i.imgur.com/5sHzZAh.png" group-title="Regional",Niederbayern TV Landshut
+#EXTINF:-1 tvg-id="NiederbayernTVLandshut.de" tvg-chno="128" tvg-name="Niederbayern TV Landshut" tvg-logo="https://i.imgur.com/5sHzZAh.png" group-title="Regional",Niederbayern TV Landshut
 https://stream03.welocal.stream/stream/fhd-nbylandshut_75262/ngrp:stream_all/index.m3u8
-#EXTINF:-1 tvg-id="NiederbayernTVPassau.de" tvg-chno="127" tvg-name="Niederbayern TV Passau" tvg-logo="https://i.imgur.com/0wnFhNi.png" group-title="Regional",Niederbayern TV Passau
+#EXTINF:-1 tvg-id="NiederbayernTVPassau.de" tvg-chno="129" tvg-name="Niederbayern TV Passau" tvg-logo="https://i.imgur.com/0wnFhNi.png" group-title="Regional",Niederbayern TV Passau
 https://stream03.welocal.stream/stream/fhd-nbypassau_49171/ngrp:stream_all/index.m3u8
-#EXTINF:-1 tvg-id="noa4Hamburg.de" tvg-chno="128" tvg-name="noa4 Hamburg" tvg-logo="https://i.imgur.com/7A2LRKI.png" group-title="Regional",noa4 Hamburg
+#EXTINF:-1 tvg-id="noa4Hamburg.de" tvg-chno="130" tvg-name="noa4 Hamburg" tvg-logo="https://i.imgur.com/7A2LRKI.png" group-title="Regional",noa4 Hamburg
 https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
-#EXTINF:-1 tvg-id="noa4Norderstedt.de" tvg-chno="129" tvg-name="noa4 Norderstedt" tvg-logo="https://i.imgur.com/941nrGb.png" group-title="Regional",noa4 Norderstedt
+#EXTINF:-1 tvg-id="noa4Norderstedt.de" tvg-chno="131" tvg-name="noa4 Norderstedt" tvg-logo="https://i.imgur.com/941nrGb.png" group-title="Regional",noa4 Norderstedt
 https://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
-#EXTINF:-1 tvg-id="NRWision.de" tvg-chno="130" tvg-name="NRWision" tvg-logo="https://i.imgur.com/RkF2Kmx.png" group-title="Regional",NRWision
+#EXTINF:-1 tvg-id="NRWision.de" tvg-chno="132" tvg-name="NRWision" tvg-logo="https://i.imgur.com/RkF2Kmx.png" group-title="Regional",NRWision
 https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="OberpfalzTV.de" tvg-chno="131" tvg-name="Oberpfalz TV" tvg-logo="https://i.imgur.com/ISI5KDd.png" group-title="Regional",Oberpfalz TV
+#EXTINF:-1 tvg-id="OberpfalzTV.de" tvg-chno="133" tvg-name="Oberpfalz TV" tvg-logo="https://i.imgur.com/ISI5KDd.png" group-title="Regional",Oberpfalz TV
 https://oberpfalztv.iptv-playoutcenter.de/oberpfalztv/oberpfalztv.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="RegioTVBodensee.de" tvg-chno="132" tvg-name="Regio TV Bodensee" tvg-logo="https://i.imgur.com/3koyLef.png" group-title="Regional",Regio TV Bodensee
+#EXTINF:-1 tvg-id="RegioTVBodensee.de" tvg-chno="134" tvg-name="Regio TV Bodensee" tvg-logo="https://i.imgur.com/3koyLef.png" group-title="Regional",Regio TV Bodensee
 https://regiotv-b.iptv-playoutcenter.de/regiotv-b/regiotv-b.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="RegioTVStuttgart.de" tvg-chno="133" tvg-name="Regio TV Stuttgart" tvg-logo="https://i.imgur.com/3koyLef.png" group-title="Regional",Regio TV Stuttgart
+#EXTINF:-1 tvg-id="RegioTVStuttgart.de" tvg-chno="135" tvg-name="Regio TV Stuttgart" tvg-logo="https://i.imgur.com/3koyLef.png" group-title="Regional",Regio TV Stuttgart
 https://regiotv-s.iptv-playoutcenter.de/regiotv-s/regiotv-s.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="RiC.de" tvg-chno="134" tvg-name="RiC" tvg-logo="https://i.imgur.com/4wMZ8Em.png" group-title="Regional",RiC
+#EXTINF:-1 tvg-id="RiC.de" tvg-chno="136" tvg-name="RiC" tvg-logo="https://i.imgur.com/4wMZ8Em.png" group-title="Regional",RiC
 https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
-#EXTINF:-1 tvg-id="SaarlandFernsehen1.de" tvg-chno="135" tvg-name="Saarland Fernsehen 1" tvg-logo="https://i.imgur.com/OodehFV.png" group-title="Regional",Saarland Fernsehen 1
+#EXTINF:-1 tvg-id="SaarlandFernsehen1.de" tvg-chno="137" tvg-name="Saarland Fernsehen 1" tvg-logo="https://i.imgur.com/OodehFV.png" group-title="Regional",Saarland Fernsehen 1
 https://saarland1.iptv-playoutcenter.de/saarland1/saarland1.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="SachsenEins.de" tvg-chno="136" tvg-name="Sachsen Eins" tvg-logo="https://i.imgur.com/2EXNdd8.png" group-title="Regional",Sachsen Eins
+#EXTINF:-1 tvg-id="SachsenEins.de" tvg-chno="138" tvg-name="Sachsen Eins" tvg-logo="https://i.imgur.com/2EXNdd8.png" group-title="Regional",Sachsen Eins
 https://sachsen1.iptv-playoutcenter.de/sachsen1/sachsen1.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="SachsenFernsehenChemnitz.de" tvg-chno="137" tvg-name="Sachsen Fernsehen Chemnitz" tvg-logo="https://i.imgur.com/4SEAbVf.png" group-title="Regional",Sachsen Fernsehen Chemnitz
+#EXTINF:-1 tvg-id="SachsenFernsehenChemnitz.de" tvg-chno="139" tvg-name="Sachsen Fernsehen Chemnitz" tvg-logo="https://i.imgur.com/4SEAbVf.png" group-title="Regional",Sachsen Fernsehen Chemnitz
 https://chemnitz.iptv-playoutcenter.de/chemnitz/chemnitzfernsehen.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="SachsenFernsehenLeipzig.de" tvg-chno="138" tvg-name="Sachsen Fernsehen Leipzig" tvg-logo="https://i.imgur.com/easmJUw.png" group-title="Regional",Sachsen Fernsehen Leipzig
+#EXTINF:-1 tvg-id="SachsenFernsehenLeipzig.de" tvg-chno="140" tvg-name="Sachsen Fernsehen Leipzig" tvg-logo="https://i.imgur.com/easmJUw.png" group-title="Regional",Sachsen Fernsehen Leipzig
 https://leipzig.iptv-playoutcenter.de/leipzig/leipzigfernsehen.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="TVIngolstadt.de" tvg-chno="139" tvg-name="TV Ingolstadt" tvg-logo="https://i.imgur.com/Ymh11VV.png" group-title="Regional",TV Ingolstadt
+#EXTINF:-1 tvg-id="TVIngolstadt.de" tvg-chno="141" tvg-name="TV Ingolstadt" tvg-logo="https://i.imgur.com/Ymh11VV.png" group-title="Regional",TV Ingolstadt
 https://stream01.welocal.stream/stream/fhd-tvingolstadt_44349/ngrp:stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-chno="140" tvg-name="Al Jazeera English" tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="International",Al Jazeera English
+#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-chno="142" tvg-name="Al Jazeera English" tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="International",Al Jazeera English
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
-#EXTINF:-1 tvg-id="DW.de" tvg-chno="141" tvg-name="DW English" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="International",DW English
+#EXTINF:-1 tvg-id="DW.de" tvg-chno="143" tvg-name="DW English" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="International",DW English
 https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
