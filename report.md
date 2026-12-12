@@ -1,4 +1,4 @@
-# Senderliste – Prüfbericht 2026-12-11 19:44 UTC
+# Senderliste – Prüfbericht 2026-12-12 18:26 UTC
 
 143 Sender in der Liste, 80 mit Programmführer. 28 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
 
@@ -49,9 +49,9 @@
 | 43 | Welt der Wunder TV | Deutsch | OK | 1080p | ja |
 | 44 | TRT 1 | Türkçe | OK | 1440p | ja |
 | 45 | TRT 2 | Türkçe | geo (in DE ok) | ?p | ja |
-| 46 | TRT Arabi | Türkçe | OK | 1440p | ja |
+| 46 | TRT Arabi | Türkçe | OK | 1080p | ja |
 | 47 | TRT Avaz | Türkçe | OK | 1440p | ja |
-| 48 | TRT Haber | Türkçe | OK | 1440p | ja |
+| 48 | TRT Haber | Türkçe | OK | 1080p | ja |
 | 49 | TRT Kurdî | Türkçe | OK | 1440p | ja |
 | 50 | TRT Müzik | Türkçe | OK | 1440p | ja |
 | 51 | TRT Spor | Türkçe | geo (in DE ok) | ?p | ja |
@@ -61,7 +61,7 @@
 | 55 | TRT Çocuk | Türkçe | OK | 1440p | ja |
 | 56 | A Haber | Türkçe | OK | 1080p | ja |
 | 57 | A Spor SD | Türkçe | OK | 1080p | – |
-| 58 | A2TV | Türkçe | OK | 1080p | – |
+| 58 | A2TV | Türkçe | Fehler 1x: TimeoutError | ?p | – |
 | 59 | ATV | Türkçe | OK | ?p | ja |
 | 60 | Cine 1 | Türkçe | OK | 1080p | – |
 | 61 | CNBC-e | Türkçe | OK | 1080p | ja |
@@ -75,7 +75,7 @@
 | 69 | Kral Pop TV | Türkçe | geo (in DE ok) | ?p | – |
 | 70 | Minika Cocuk | Türkçe | OK | 720p | ja |
 | 71 | Minika Go | Türkçe | OK | 720p | ja |
-| 72 | NOW | Türkçe | Fehler 3x: TimeoutError | ?p | ja |
+| 72 | NOW | Türkçe | OK | ?p | ja |
 | 73 | NTV | Türkçe | OK | 1080p | ja |
 | 74 | Number 1 Ask | Türkçe | OK | 720p | – |
 | 75 | Number 1 Damar | Türkçe | OK | 720p | – |
@@ -88,7 +88,7 @@
 | 82 | TJK TV | Türkçe | OK | 1080p | – |
 | 83 | TRT Belgesel | Türkçe | geo (in DE ok) | ?p | ja |
 | 84 | TRT Diyanet Cocuk | Türkçe | OK | 1440p | ja |
-| 85 | TRT Genc | Türkçe | OK | 1440p | ja |
+| 85 | TRT Genc | Türkçe | geo (in DE ok) | ?p | ja |
 | 86 | TRT Spor Yildiz | Türkçe | OK | 1440p | ja |
 | 87 | TV 264 | Türkçe | OK | 1080p | – |
 | 88 | TV8 | Türkçe | OK | 1080p | ja |
@@ -150,19 +150,19 @@
 
 ## Vorübergehend entfernt
 
-- SCHLAGER DELUXE (Deutsch): 21x HTTP 404
-- TRT Belgesel (Türkçe): 12x HTTP 503
-- 24 TV (Türkçe): 9x HTTP 404
-- GZT (Türkçe): 13x HTTP 404
-- Kanal 7 (Türkçe): 13x URLError
-- Kanal Hayat (Türkçe): 13x URLError
-- Tele 1 (Türkçe): 5x HTTP 404
-- TV 4 (Türkçe): 9x HTTP 404
-- TVNET (Türkçe): 13x HTTP 404
-- Al Sunnah Al Nabawiyah TV (Islam): 4x HTTP 404
-- Kanali 7 (Shqip): 21x HTTP 404
-- A2 CNN Albania (Shqip): 21x URLError
-- TV Apollon (Shqip): 14x URLError
-- T7 (Kosova): 2x HTTP 404
-- Hamburg 1 (Regional): 13x URLError
-- Tide TV (Regional): 13x URLError
+- SCHLAGER DELUXE (Deutsch): 22x HTTP 404
+- TRT Belgesel (Türkçe): 13x HTTP 503
+- 24 TV (Türkçe): 10x HTTP 404
+- GZT (Türkçe): 14x HTTP 404
+- Kanal 7 (Türkçe): 14x URLError
+- Kanal Hayat (Türkçe): 14x URLError
+- Tele 1 (Türkçe): 6x HTTP 404
+- TV 4 (Türkçe): 10x HTTP 404
+- TVNET (Türkçe): 14x HTTP 404
+- Al Sunnah Al Nabawiyah TV (Islam): 5x HTTP 404
+- Kanali 7 (Shqip): 22x HTTP 404
+- A2 CNN Albania (Shqip): 22x URLError
+- TV Apollon (Shqip): 15x URLError
+- T7 (Kosova): 3x HTTP 404
+- Hamburg 1 (Regional): 14x URLError
+- Tide TV (Regional): 14x URLError
