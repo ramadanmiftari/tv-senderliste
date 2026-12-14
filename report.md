@@ -1,4 +1,4 @@
-# Senderliste – Prüfbericht 2026-12-13 17:55 UTC
+# Senderliste – Prüfbericht 2026-12-14 19:30 UTC
 
 144 Sender in der Liste, 81 mit Programmführer. 31 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
 
@@ -49,20 +49,20 @@
 | 43 | Welt der Wunder TV | Deutsch | OK | 1080p | ja |
 | 44 | TRT 1 | Türkçe | OK | 1440p | ja |
 | 45 | TRT 2 | Türkçe | geo (in DE ok) | ?p | ja |
-| 46 | TRT Arabi | Türkçe | OK | 1080p | ja |
+| 46 | TRT Arabi | Türkçe | OK | 1440p | ja |
 | 47 | TRT Avaz | Türkçe | OK | 1440p | ja |
-| 48 | TRT Haber | Türkçe | OK | 1080p | ja |
+| 48 | TRT Haber | Türkçe | OK | 1440p | ja |
 | 49 | TRT Kurdî | Türkçe | OK | 1440p | ja |
 | 50 | TRT Müzik | Türkçe | OK | 1440p | ja |
 | 51 | TRT Spor | Türkçe | geo (in DE ok) | ?p | ja |
 | 52 | TRT Spor 2 | Türkçe | geo (in DE ok) | ?p | – |
 | 53 | TRT Türk | Türkçe | OK | 1440p | ja |
 | 54 | TRT World | Türkçe | OK | 1440p | ja |
-| 55 | TRT Çocuk | Türkçe | geo (in DE ok) | ?p | ja |
+| 55 | TRT Çocuk | Türkçe | OK | 1440p | ja |
 | 56 | A Haber | Türkçe | OK | 1080p | ja |
-| 57 | A Spor SD | Türkçe | Fehler 1x: TimeoutError | ?p | – |
+| 57 | A Spor SD | Türkçe | OK | 1080p | – |
 | 58 | A2TV | Türkçe | OK | 1080p | – |
-| 59 | ATV | Türkçe | OK | ?p | ja |
+| 59 | ATV | Türkçe | Fehler 1x: TimeoutError | ?p | ja |
 | 60 | Cine 1 | Türkçe | OK | 1080p | – |
 | 61 | CNBC-e | Türkçe | OK | 1080p | ja |
 | 62 | Dream Turk | Türkçe | OK | ?p | ja |
@@ -75,7 +75,7 @@
 | 69 | Kral Pop TV | Türkçe | geo (in DE ok) | ?p | – |
 | 70 | Minika Cocuk | Türkçe | OK | 720p | ja |
 | 71 | Minika Go | Türkçe | OK | 720p | ja |
-| 72 | NOW | Türkçe | Fehler 1x: TimeoutError | ?p | ja |
+| 72 | NOW | Türkçe | Fehler 2x: TimeoutError | ?p | ja |
 | 73 | NTV | Türkçe | OK | 1080p | ja |
 | 74 | Number 1 Ask | Türkçe | OK | 720p | – |
 | 75 | Number 1 Damar | Türkçe | OK | 720p | – |
@@ -88,7 +88,7 @@
 | 82 | TJK TV | Türkçe | OK | 1080p | – |
 | 83 | TRT Belgesel | Türkçe | geo (in DE ok) | ?p | ja |
 | 84 | TRT Diyanet Cocuk | Türkçe | OK | 1440p | ja |
-| 85 | TRT Genc | Türkçe | OK | 1080p | ja |
+| 85 | TRT Genc | Türkçe | OK | 1440p | ja |
 | 86 | TRT Spor Yildiz | Türkçe | OK | 1440p | ja |
 | 87 | TV 264 | Türkçe | OK | 1080p | – |
 | 88 | TV8 | Türkçe | OK | 1080p | ja |
@@ -99,7 +99,7 @@
 | 93 | Syri | Shqip | OK | ?p | ja |
 | 94 | Tropoja | Shqip | OK | 1080p | – |
 | 95 | Vizion Plus | Shqip | OK | 1080p | ja |
-| 96 | Fieri Tv | Shqip | OK | 720p | – |
+| 96 | Fieri Tv | Shqip | Fehler 1x: empty-playlist | ?p | – |
 | 97 | RTK 3 | Kosova | OK | 720p | ja |
 | 98 | Kohavision | Kosova | OK | ?p | – |
 | 99 | RTV21 | Kosova | OK | ?p | ja |
@@ -151,16 +151,16 @@
 
 ## Vorübergehend entfernt
 
-- SCHLAGER DELUXE (Deutsch): 23x HTTP 404
-- TRT Belgesel (Türkçe): 14x HTTP 503
-- GZT (Türkçe): 15x HTTP 404
-- Kanal 7 (Türkçe): 15x URLError
-- Kanal Hayat (Türkçe): 15x URLError
-- Tele 1 (Türkçe): 7x HTTP 404
-- TVNET (Türkçe): 15x HTTP 404
-- Kanali 7 (Shqip): 23x HTTP 404
-- A2 CNN Albania (Shqip): 23x URLError
-- TV Apollon (Shqip): 16x URLError
-- T7 (Kosova): 4x HTTP 404
-- Hamburg 1 (Regional): 15x URLError
-- Tide TV (Regional): 15x URLError
+- SCHLAGER DELUXE (Deutsch): 24x HTTP 404
+- TRT Belgesel (Türkçe): 15x HTTP 503
+- GZT (Türkçe): 16x HTTP 404
+- Kanal 7 (Türkçe): 16x URLError
+- Kanal Hayat (Türkçe): 16x URLError
+- Tele 1 (Türkçe): 8x HTTP 404
+- TVNET (Türkçe): 16x HTTP 404
+- Kanali 7 (Shqip): 24x HTTP 404
+- A2 CNN Albania (Shqip): 24x URLError
+- TV Apollon (Shqip): 17x URLError
+- T7 (Kosova): 5x HTTP 404
+- Hamburg 1 (Regional): 16x URLError
+- Tide TV (Regional): 16x URLError
