@@ -1,6 +1,6 @@
-# Senderliste – Prüfbericht 2026-12-18 09:46 UTC
+# Senderliste – Prüfbericht 2026-12-19 09:21 UTC
 
-140 Sender in der Liste, 79 mit Programmführer. 33 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
+139 Sender in der Liste, 78 mit Programmführer. 33 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
 
 | Nr | Sender | Gruppe | Status | Auflösung | EPG |
 |---|---|---|---|---|---|
@@ -46,7 +46,7 @@
 | 40 | Volksmusik TV | Deutsch | OK | 1080p | – |
 | 41 | Welt der Wunder TV | Deutsch | OK | 1080p | ja |
 | 42 | TRT 1 | Türkçe | OK | 1440p | ja |
-| 43 | TRT 2 | Türkçe | OK | 1440p | ja |
+| 43 | TRT 2 | Türkçe | geo (in DE ok) | ?p | ja |
 | 44 | TRT Arabi | Türkçe | OK | 1440p | ja |
 | 45 | TRT Avaz | Türkçe | OK | 1440p | ja |
 | 46 | TRT Haber | Türkçe | OK | 1440p | ja |
@@ -56,9 +56,9 @@
 | 50 | TRT Spor 2 | Türkçe | geo (in DE ok) | ?p | – |
 | 51 | TRT Türk | Türkçe | OK | 1440p | ja |
 | 52 | TRT World | Türkçe | OK | 1440p | ja |
-| 53 | TRT Çocuk | Türkçe | OK | 1440p | ja |
+| 53 | TRT Çocuk | Türkçe | geo (in DE ok) | ?p | ja |
 | 54 | A Haber | Türkçe | OK | 1080p | ja |
-| 55 | A Spor SD | Türkçe | OK | 1080p | – |
+| 55 | A Spor SD | Türkçe | Fehler 1x: TimeoutError | ?p | – |
 | 56 | A2TV | Türkçe | OK | 1080p | – |
 | 57 | Cine 1 | Türkçe | OK | 1080p | – |
 | 58 | CNBC-e | Türkçe | OK | 1080p | ja |
@@ -66,7 +66,7 @@
 | 60 | Ekoturk | Türkçe | OK | 720p | ja |
 | 61 | Euro D | Türkçe | OK | ?p | ja |
 | 62 | Flash Haber TV | Türkçe | OK | 1080p | ja |
-| 63 | Halk TV SD | Türkçe | Fehler 1x: URLError | ?p | – |
+| 63 | Halk TV SD | Türkçe | OK | 1080p | – |
 | 64 | HTSpor TV | Türkçe | OK | 1080p | ja |
 | 65 | Kanal D | Türkçe | OK | 1080p | ja |
 | 66 | Kral Pop TV | Türkçe | OK | 720p | – |
@@ -81,80 +81,80 @@
 | 75 | Power TV | Türkçe | OK | 1080p | ja |
 | 76 | Star TV | Türkçe | OK | ?p | ja |
 | 77 | TBMM TV | Türkçe | OK | ?p | – |
-| 78 | Tele 1 | Türkçe | OK | ?p | ja |
-| 79 | TGRT Haber | Türkçe | OK | ?p | ja |
-| 80 | TJK TV | Türkçe | OK | 1080p | – |
-| 81 | TRT Belgesel | Türkçe | geo (in DE ok) | ?p | ja |
-| 82 | TRT Diyanet Cocuk | Türkçe | OK | 1440p | ja |
-| 83 | TRT Genc | Türkçe | geo (in DE ok) | ?p | ja |
-| 84 | TRT Spor Yildiz | Türkçe | OK | 1440p | ja |
-| 85 | TV 264 | Türkçe | OK | 1080p | – |
-| 86 | TV8 | Türkçe | OK | 1080p | ja |
-| 87 | AlbKanale Music TV | Shqip | OK | 1080p | – |
-| 88 | CNA | Shqip | OK | ?p | – |
-| 89 | News 24 | Shqip | OK | 1080p | – |
-| 90 | Ora News | Shqip | OK | ?p | – |
-| 91 | Syri | Shqip | OK | ?p | ja |
-| 92 | Tropoja | Shqip | OK | 1080p | – |
-| 93 | Vizion Plus | Shqip | OK | 1080p | ja |
-| 94 | Fieri Tv | Shqip | OK | 720p | – |
-| 95 | RTK 3 | Kosova | OK | 720p | ja |
-| 96 | Kohavision | Kosova | OK | ?p | – |
-| 97 | RTV21 | Kosova | OK | ?p | ja |
-| 98 | TV Arta | Kosova | OK | 720p | ja |
-| 99 | TV Syri | Kosova | OK | 720p | ja |
-| 100 | Diyanet TV | Islam | OK | 1080p | ja |
-| 101 | Iqraa Africa & Europe | Islam | OK | 1080p | – |
-| 102 | Iqraa Quran | Islam | OK | 1080p | – |
-| 103 | Lalegul TV | Islam | OK | 720p | ja |
-| 104 | Qatar TV The Holy Quran | Islam | OK | 1080p | – |
-| 105 | Naruto | Anime | OK | 1080p | – |
-| 106 | RetroCrush | Anime | OK | 1080p | – |
-| 107 | Sonic TV | Anime | OK | 480p | – |
-| 108 | Yu-Gi-Oh! | Anime | OK | 1080p | – |
-| 109 | Grjngo Western Movies | Filme | OK | 720p | – |
-| 110 | Zee One German | Serien | OK | 720p | – |
-| 111 | Adventure Earth | Dokus | OK | 1080p | – |
-| 112 | Autentic History | Dokus | OK | 1080p | – |
-| 113 | Autentic Travel | Dokus | OK | 1080p | – |
-| 114 | Love The Planet DE | Dokus | geo (in DE ok) | ?p | – |
-| 115 | FIFA+ German | Sport | OK | 720p | – |
-| 116 | Horse & Country TV | Sport | OK | 1080p | – |
-| 117 | More Than Sports TV | Sport | OK | 1080p | ja |
-| 118 | Strongman | Sport | OK | 720p | – |
-| 119 | World of Freesports | Sport | OK | 1080p | – |
-| 120 | Alex Berlin | Regional | OK | 1080p | – |
-| 121 | Allgau TV | Regional | OK | 1080p | – |
-| 122 | Augsburg TV | Regional | OK | 1080p | – |
-| 123 | Niederbayern TV | Regional | OK | 1080p | – |
-| 124 | Niederbayern TV Deggendorf & Straubing | Regional | OK | 1080p | – |
-| 125 | Niederbayern TV Landshut | Regional | OK | 1080p | – |
-| 126 | Niederbayern TV Passau | Regional | OK | 1080p | – |
-| 127 | noa4 Hamburg | Regional | OK | ?p | – |
-| 128 | noa4 Norderstedt | Regional | OK | ?p | – |
-| 129 | NRWision | Regional | OK | 1080p | – |
-| 130 | Oberpfalz TV | Regional | OK | 1080p | – |
-| 131 | Regio TV Bodensee | Regional | OK | 1080p | – |
-| 132 | Regio TV Stuttgart | Regional | OK | 1080p | – |
-| 133 | RiC | Regional | OK | 1080p | ja |
-| 134 | Saarland Fernsehen 1 | Regional | OK | 1080p | – |
-| 135 | Sachsen Eins | Regional | OK | 1080p | – |
-| 136 | Sachsen Fernsehen Chemnitz | Regional | OK | 1080p | – |
-| 137 | Sachsen Fernsehen Leipzig | Regional | OK | 1080p | – |
-| 138 | TV Ingolstadt | Regional | OK | 1080p | – |
-| 139 | Al Jazeera English | International | OK | 1080p | ja |
-| 140 | DW English | International | OK | 1080p | – |
+| 78 | TGRT Haber | Türkçe | OK | ?p | ja |
+| 79 | TJK TV | Türkçe | OK | 1080p | – |
+| 80 | TRT Belgesel | Türkçe | geo (in DE ok) | ?p | ja |
+| 81 | TRT Diyanet Cocuk | Türkçe | OK | 1440p | ja |
+| 82 | TRT Genc | Türkçe | OK | 1440p | ja |
+| 83 | TRT Spor Yildiz | Türkçe | OK | 1440p | ja |
+| 84 | TV 264 | Türkçe | OK | 1080p | – |
+| 85 | TV8 | Türkçe | OK | 1080p | ja |
+| 86 | AlbKanale Music TV | Shqip | OK | 1080p | – |
+| 87 | CNA | Shqip | OK | ?p | – |
+| 88 | News 24 | Shqip | OK | 1080p | – |
+| 89 | Ora News | Shqip | OK | ?p | – |
+| 90 | Syri | Shqip | OK | ?p | ja |
+| 91 | Tropoja | Shqip | OK | 1080p | – |
+| 92 | Vizion Plus | Shqip | OK | 1080p | ja |
+| 93 | Fieri Tv | Shqip | OK | 720p | – |
+| 94 | RTK 3 | Kosova | OK | 720p | ja |
+| 95 | Kohavision | Kosova | OK | ?p | – |
+| 96 | RTV21 | Kosova | OK | ?p | ja |
+| 97 | TV Arta | Kosova | OK | 720p | ja |
+| 98 | TV Syri | Kosova | OK | 720p | ja |
+| 99 | Diyanet TV | Islam | OK | 1080p | ja |
+| 100 | Iqraa Africa & Europe | Islam | OK | 1080p | – |
+| 101 | Iqraa Quran | Islam | OK | 1080p | – |
+| 102 | Lalegul TV | Islam | OK | 720p | ja |
+| 103 | Qatar TV The Holy Quran | Islam | OK | 1080p | – |
+| 104 | Naruto | Anime | OK | 1080p | – |
+| 105 | RetroCrush | Anime | OK | 1080p | – |
+| 106 | Sonic TV | Anime | OK | 480p | – |
+| 107 | Yu-Gi-Oh! | Anime | OK | 1080p | – |
+| 108 | Grjngo Western Movies | Filme | OK | 720p | – |
+| 109 | Zee One German | Serien | OK | 720p | – |
+| 110 | Adventure Earth | Dokus | OK | 1080p | – |
+| 111 | Autentic History | Dokus | OK | 1080p | – |
+| 112 | Autentic Travel | Dokus | OK | 1080p | – |
+| 113 | Love The Planet DE | Dokus | geo (in DE ok) | ?p | – |
+| 114 | FIFA+ German | Sport | OK | 720p | – |
+| 115 | Horse & Country TV | Sport | OK | 1080p | – |
+| 116 | More Than Sports TV | Sport | OK | 1080p | ja |
+| 117 | Strongman | Sport | OK | 720p | – |
+| 118 | World of Freesports | Sport | OK | 1080p | – |
+| 119 | Alex Berlin | Regional | OK | 1080p | – |
+| 120 | Allgau TV | Regional | OK | 1080p | – |
+| 121 | Augsburg TV | Regional | OK | 1080p | – |
+| 122 | Niederbayern TV | Regional | OK | 1080p | – |
+| 123 | Niederbayern TV Deggendorf & Straubing | Regional | OK | 1080p | – |
+| 124 | Niederbayern TV Landshut | Regional | OK | 1080p | – |
+| 125 | Niederbayern TV Passau | Regional | OK | 1080p | – |
+| 126 | noa4 Hamburg | Regional | OK | ?p | – |
+| 127 | noa4 Norderstedt | Regional | OK | ?p | – |
+| 128 | NRWision | Regional | OK | 1080p | – |
+| 129 | Oberpfalz TV | Regional | OK | 1080p | – |
+| 130 | Regio TV Bodensee | Regional | OK | 1080p | – |
+| 131 | Regio TV Stuttgart | Regional | OK | 1080p | – |
+| 132 | RiC | Regional | OK | 1080p | ja |
+| 133 | Saarland Fernsehen 1 | Regional | OK | 1080p | – |
+| 134 | Sachsen Eins | Regional | OK | 1080p | – |
+| 135 | Sachsen Fernsehen Chemnitz | Regional | OK | 1080p | – |
+| 136 | Sachsen Fernsehen Leipzig | Regional | OK | 1080p | – |
+| 137 | TV Ingolstadt | Regional | OK | 1080p | – |
+| 138 | Al Jazeera English | International | OK | 1080p | ja |
+| 139 | DW English | International | OK | 1080p | – |
 
 ## Vorübergehend entfernt
 
-- DELUXE MUSIC DANCE BY KONTOR (Deutsch): 1x HTTP 404
-- SCHLAGER DELUXE (Deutsch): 28x HTTP 404
-- Deluxe Dance (Deutsch): 1x HTTP 404
-- TRT Belgesel (Türkçe): 19x HTTP 503
-- ATV (Türkçe): 5x TimeoutError
-- Kanali 7 (Shqip): 28x HTTP 404
-- A2 CNN Albania (Shqip): 28x URLError
-- TV Apollon (Shqip): 21x URLError
-- T7 (Kosova): 9x HTTP 404
-- Hamburg 1 (Regional): 20x URLError
-- Tide TV (Regional): 20x URLError
+- DELUXE MUSIC DANCE BY KONTOR (Deutsch): 2x HTTP 404
+- SCHLAGER DELUXE (Deutsch): 29x HTTP 404
+- Deluxe Dance (Deutsch): 2x HTTP 404
+- TRT Belgesel (Türkçe): 20x HTTP 503
+- ATV (Türkçe): 6x TimeoutError
+- Tele 1 (Türkçe): 1x HTTP 404
+- Kanali 7 (Shqip): 29x HTTP 404
+- A2 CNN Albania (Shqip): 29x URLError
+- TV Apollon (Shqip): 22x URLError
+- T7 (Kosova): 10x HTTP 404
+- Hamburg 1 (Regional): 21x URLError
+- Tide TV (Regional): 21x URLError
