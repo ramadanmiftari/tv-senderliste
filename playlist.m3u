@@ -261,25 +261,23 @@ https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
 https://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
 #EXTINF:-1 tvg-id="NRWision.de" tvg-chno="131" tvg-name="NRWision" tvg-logo="https://i.imgur.com/RkF2Kmx.png" group-title="Regional",NRWision
 https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="OberpfalzTV.de" tvg-chno="132" tvg-name="Oberpfalz TV" tvg-logo="https://i.imgur.com/ISI5KDd.png" group-title="Regional",Oberpfalz TV
-https://oberpfalztv.iptv-playoutcenter.de/oberpfalztv/oberpfalztv.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="RegioTVBodensee.de" tvg-chno="133" tvg-name="Regio TV Bodensee" tvg-logo="https://i.imgur.com/3koyLef.png" group-title="Regional",Regio TV Bodensee
+#EXTINF:-1 tvg-id="RegioTVBodensee.de" tvg-chno="132" tvg-name="Regio TV Bodensee" tvg-logo="https://i.imgur.com/3koyLef.png" group-title="Regional",Regio TV Bodensee
 https://regiotv-b.iptv-playoutcenter.de/regiotv-b/regiotv-b.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="RegioTVStuttgart.de" tvg-chno="134" tvg-name="Regio TV Stuttgart" tvg-logo="https://i.imgur.com/3koyLef.png" group-title="Regional",Regio TV Stuttgart
+#EXTINF:-1 tvg-id="RegioTVStuttgart.de" tvg-chno="133" tvg-name="Regio TV Stuttgart" tvg-logo="https://i.imgur.com/3koyLef.png" group-title="Regional",Regio TV Stuttgart
 https://regiotv-s.iptv-playoutcenter.de/regiotv-s/regiotv-s.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="RiC.de" tvg-chno="135" tvg-name="RiC" tvg-logo="https://i.imgur.com/4wMZ8Em.png" group-title="Regional",RiC
+#EXTINF:-1 tvg-id="RiC.de" tvg-chno="134" tvg-name="RiC" tvg-logo="https://i.imgur.com/4wMZ8Em.png" group-title="Regional",RiC
 https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
-#EXTINF:-1 tvg-id="SaarlandFernsehen1.de" tvg-chno="136" tvg-name="Saarland Fernsehen 1" tvg-logo="https://i.imgur.com/OodehFV.png" group-title="Regional",Saarland Fernsehen 1
+#EXTINF:-1 tvg-id="SaarlandFernsehen1.de" tvg-chno="135" tvg-name="Saarland Fernsehen 1" tvg-logo="https://i.imgur.com/OodehFV.png" group-title="Regional",Saarland Fernsehen 1
 https://saarland1.iptv-playoutcenter.de/saarland1/saarland1.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="SachsenEins.de" tvg-chno="137" tvg-name="Sachsen Eins" tvg-logo="https://i.imgur.com/2EXNdd8.png" group-title="Regional",Sachsen Eins
+#EXTINF:-1 tvg-id="SachsenEins.de" tvg-chno="136" tvg-name="Sachsen Eins" tvg-logo="https://i.imgur.com/2EXNdd8.png" group-title="Regional",Sachsen Eins
 https://sachsen1.iptv-playoutcenter.de/sachsen1/sachsen1.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="SachsenFernsehenChemnitz.de" tvg-chno="138" tvg-name="Sachsen Fernsehen Chemnitz" tvg-logo="https://i.imgur.com/4SEAbVf.png" group-title="Regional",Sachsen Fernsehen Chemnitz
+#EXTINF:-1 tvg-id="SachsenFernsehenChemnitz.de" tvg-chno="137" tvg-name="Sachsen Fernsehen Chemnitz" tvg-logo="https://i.imgur.com/4SEAbVf.png" group-title="Regional",Sachsen Fernsehen Chemnitz
 https://chemnitz.iptv-playoutcenter.de/chemnitz/chemnitzfernsehen.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="SachsenFernsehenLeipzig.de" tvg-chno="139" tvg-name="Sachsen Fernsehen Leipzig" tvg-logo="https://i.imgur.com/easmJUw.png" group-title="Regional",Sachsen Fernsehen Leipzig
+#EXTINF:-1 tvg-id="SachsenFernsehenLeipzig.de" tvg-chno="138" tvg-name="Sachsen Fernsehen Leipzig" tvg-logo="https://i.imgur.com/easmJUw.png" group-title="Regional",Sachsen Fernsehen Leipzig
 https://leipzig.iptv-playoutcenter.de/leipzig/leipzigfernsehen.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="TVIngolstadt.de" tvg-chno="140" tvg-name="TV Ingolstadt" tvg-logo="https://i.imgur.com/Ymh11VV.png" group-title="Regional",TV Ingolstadt
+#EXTINF:-1 tvg-id="TVIngolstadt.de" tvg-chno="139" tvg-name="TV Ingolstadt" tvg-logo="https://i.imgur.com/Ymh11VV.png" group-title="Regional",TV Ingolstadt
 https://stream01.welocal.stream/stream/fhd-tvingolstadt_44349/ngrp:stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-chno="141" tvg-name="Al Jazeera English" tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="International",Al Jazeera English
+#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-chno="140" tvg-name="Al Jazeera English" tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="International",Al Jazeera English
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
-#EXTINF:-1 tvg-id="DW.de" tvg-chno="142" tvg-name="DW English" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="International",DW English
+#EXTINF:-1 tvg-id="DW.de" tvg-chno="141" tvg-name="DW English" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="International",DW English
 https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8

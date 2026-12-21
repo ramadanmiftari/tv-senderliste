@@ -1,6 +1,6 @@
-# Senderliste – Prüfbericht 2026-12-20 09:29 UTC
+# Senderliste – Prüfbericht 2026-12-21 10:46 UTC
 
-142 Sender in der Liste, 80 mit Programmführer. 37 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
+141 Sender in der Liste, 80 mit Programmführer. 37 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
 
 | Nr | Sender | Gruppe | Status | Auflösung | EPG |
 |---|---|---|---|---|---|
@@ -58,7 +58,7 @@
 | 52 | TRT Spor 2 | Türkçe | geo (in DE ok) | ?p | – |
 | 53 | TRT Türk | Türkçe | OK | 1440p | ja |
 | 54 | TRT World | Türkçe | OK | 1440p | ja |
-| 55 | TRT Çocuk | Türkçe | geo (in DE ok) | ?p | ja |
+| 55 | TRT Çocuk | Türkçe | OK | 1440p | ja |
 | 56 | A Haber | Türkçe | OK | 1080p | ja |
 | 57 | A Spor SD | Türkçe | OK | 1080p | – |
 | 58 | A2TV | Türkçe | OK | 1080p | – |
@@ -135,26 +135,26 @@
 | 129 | noa4 Hamburg | Regional | OK | ?p | – |
 | 130 | noa4 Norderstedt | Regional | OK | ?p | – |
 | 131 | NRWision | Regional | OK | 1080p | – |
-| 132 | Oberpfalz TV | Regional | OK | 1080p | – |
-| 133 | Regio TV Bodensee | Regional | OK | 1080p | – |
-| 134 | Regio TV Stuttgart | Regional | OK | 1080p | – |
-| 135 | RiC | Regional | OK | 1080p | ja |
-| 136 | Saarland Fernsehen 1 | Regional | OK | 1080p | – |
-| 137 | Sachsen Eins | Regional | OK | 1080p | – |
-| 138 | Sachsen Fernsehen Chemnitz | Regional | OK | 1080p | – |
-| 139 | Sachsen Fernsehen Leipzig | Regional | OK | 1080p | – |
-| 140 | TV Ingolstadt | Regional | OK | 1080p | – |
-| 141 | Al Jazeera English | International | OK | 1080p | ja |
-| 142 | DW English | International | OK | 1080p | – |
+| 132 | Regio TV Bodensee | Regional | OK | 1080p | – |
+| 133 | Regio TV Stuttgart | Regional | OK | 1080p | – |
+| 134 | RiC | Regional | OK | 1080p | ja |
+| 135 | Saarland Fernsehen 1 | Regional | OK | 1080p | – |
+| 136 | Sachsen Eins | Regional | OK | 1080p | – |
+| 137 | Sachsen Fernsehen Chemnitz | Regional | OK | 1080p | – |
+| 138 | Sachsen Fernsehen Leipzig | Regional | OK | 1080p | – |
+| 139 | TV Ingolstadt | Regional | OK | 1080p | – |
+| 140 | Al Jazeera English | International | OK | 1080p | ja |
+| 141 | DW English | International | OK | 1080p | – |
 
 ## Vorübergehend entfernt
 
-- SCHLAGER DELUXE (Deutsch): 30x HTTP 404
-- TRT Belgesel (Türkçe): 21x HTTP 503
-- Tele 1 (Türkçe): 2x HTTP 404
-- Kanali 7 (Shqip): 30x HTTP 404
-- A2 CNN Albania (Shqip): 30x URLError
-- TV Apollon (Shqip): 23x URLError
-- T7 (Kosova): 11x HTTP 404
-- Hamburg 1 (Regional): 22x URLError
-- Tide TV (Regional): 22x URLError
+- SCHLAGER DELUXE (Deutsch): 31x HTTP 404
+- TRT Belgesel (Türkçe): 22x HTTP 503
+- Tele 1 (Türkçe): 3x HTTP 404
+- Kanali 7 (Shqip): 31x HTTP 404
+- A2 CNN Albania (Shqip): 31x URLError
+- TV Apollon (Shqip): 24x URLError
+- T7 (Kosova): 12x HTTP 404
+- Hamburg 1 (Regional): 23x URLError
+- Oberpfalz TV (Regional): 1x HTTP 404
+- Tide TV (Regional): 23x URLError
