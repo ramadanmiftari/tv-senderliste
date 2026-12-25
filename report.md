@@ -1,4 +1,4 @@
-# Senderliste – Prüfbericht 2026-12-24 10:33 UTC
+# Senderliste – Prüfbericht 2026-12-25 10:43 UTC
 
 143 Sender in der Liste, 79 mit Programmführer. 37 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
 
@@ -12,7 +12,7 @@
 | 6 | Das Erste | Deutsch | OK | 1080p | ja |
 | 7 | DELUXE MUSIC | Deutsch | OK | 720p | ja |
 | 8 | DELUXE MUSIC DANCE BY KONTOR | Deutsch | OK | 1080p | ja |
-| 9 | DELUXE MUSIC RAP | Deutsch | OK | 1080p | ja |
+| 9 | DELUXE MUSIC RAP | Deutsch | OK | 720p | ja |
 | 10 | HR | Deutsch | OK | 1080p | ja |
 | 11 | KiKa | Deutsch | OK | 1080p | ja |
 | 12 | MDR Sachsen | Deutsch | geo (in DE ok) | ?p | ja |
@@ -60,7 +60,7 @@
 | 54 | TRT World | Türkçe | OK | 1440p | ja |
 | 55 | TRT Çocuk | Türkçe | geo (in DE ok) | ?p | ja |
 | 56 | A Haber | Türkçe | OK | 1080p | ja |
-| 57 | A Spor SD | Türkçe | Fehler 2x: TimeoutError | ?p | – |
+| 57 | A Spor SD | Türkçe | OK | 1080p | – |
 | 58 | A2TV | Türkçe | OK | 1080p | – |
 | 59 | ATV | Türkçe | OK | ?p | ja |
 | 60 | Cine 1 | Türkçe | OK | 1080p | – |
@@ -150,11 +150,11 @@
 
 ## Vorübergehend entfernt
 
-- SCHLAGER DELUXE (Deutsch): 34x HTTP 404
-- TRT Belgesel (Türkçe): 25x HTTP 503
-- Tele 1 (Türkçe): 6x HTTP 404
-- Kanali 7 (Shqip): 34x HTTP 404
-- A2 CNN Albania (Shqip): 34x URLError
-- T7 (Kosova): 1x HTTP 404
-- Hamburg 1 (Regional): 26x URLError
-- Tide TV (Regional): 26x URLError
+- SCHLAGER DELUXE (Deutsch): 35x HTTP 404
+- TRT Belgesel (Türkçe): 26x HTTP 503
+- Tele 1 (Türkçe): 7x HTTP 404
+- Kanali 7 (Shqip): 35x HTTP 404
+- A2 CNN Albania (Shqip): 35x URLError
+- T7 (Kosova): 2x HTTP 404
+- Hamburg 1 (Regional): 27x URLError
+- Tide TV (Regional): 27x URLError
