@@ -189,16 +189,16 @@ https://stream.syritv.al/live/syritv/playlist.m3u8
 https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVApollon.al" tvg-chno="95" tvg-name="TV Apollon" tvg-logo="https://i.imgur.com/gUz2AjM.png" group-title="Shqip",TV Apollon
 https://live.apollon.tv/Apollon-Web/video.m3u8?token=tnt9u76reF0d1
-#EXTINF:-1 tvg-id="VizionPlus.al" tvg-chno="96" tvg-name="Vizion Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vizion_Plus.svg/500px-Vizion_Plus.svg.png" group-title="Shqip",Vizion Plus
-https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
-#EXTINF:-1 tvg-id="FieriTv.al" tvg-chno="97" tvg-name="Fieri Tv" tvg-logo="https://raw.githubusercontent.com/biptv/fieri-tv-logo/main/120.png" group-title="Shqip",Fieri Tv
+#EXTINF:-1 tvg-id="FieriTv.al" tvg-chno="96" tvg-name="Fieri Tv" tvg-logo="https://raw.githubusercontent.com/biptv/fieri-tv-logo/main/120.png" group-title="Shqip",Fieri Tv
 https://live.fieritv.com/hls/fieritv/index.m3u8
-#EXTINF:-1 tvg-id="RTK3.xk" tvg-chno="98" tvg-name="RTK 3" tvg-logo="https://i.imgur.com/Ut9VcT3.png" group-title="Kosova",RTK 3
+#EXTINF:-1 tvg-id="RTK3.xk" tvg-chno="97" tvg-name="RTK 3" tvg-logo="https://i.imgur.com/Ut9VcT3.png" group-title="Kosova",RTK 3
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8
-#EXTINF:-1 tvg-id="Kohavision.xk" tvg-chno="99" tvg-name="Kohavision" tvg-logo="https://i.imgur.com/LOi9yma.png" group-title="Kosova",Kohavision
+#EXTINF:-1 tvg-id="Kohavision.xk" tvg-chno="98" tvg-name="Kohavision" tvg-logo="https://i.imgur.com/LOi9yma.png" group-title="Kosova",Kohavision
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/tracks-v4a1/mono.m3u8
-#EXTINF:-1 tvg-id="RTV21.xk" tvg-chno="100" tvg-name="RTV21" tvg-logo="https://i.imgur.com/AqQltGh.png" group-title="Kosova",RTV21
+#EXTINF:-1 tvg-id="RTV21.xk" tvg-chno="99" tvg-name="RTV21" tvg-logo="https://i.imgur.com/AqQltGh.png" group-title="Kosova",RTV21
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/tracks-v2a1/mono.m3u8
+#EXTINF:-1 tvg-id="T7.xk" tvg-chno="100" tvg-name="T7" tvg-logo="https://i.imgur.com/b7FvSJj.png" group-title="Kosova",T7
+https://gjirafa-video-live.gjirafa.net/gjvideo-livestream-specific/1z8-byc-4ee-lc9/index.m3u8
 #EXTINF:-1 tvg-id="TVArta.xk" tvg-chno="101" tvg-name="TV Arta" tvg-logo="https://i.imgur.com/MAhJkK9.png" group-title="Kosova",TV Arta
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
 #EXTINF:-1 tvg-id="TVSyri.xk" tvg-chno="102" tvg-name="TV Syri" tvg-logo="https://i.imgur.com/ZQuFosn.png" group-title="Kosova",TV Syri
