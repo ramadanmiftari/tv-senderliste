@@ -1,4 +1,4 @@
-# Senderliste – Prüfbericht 2026-12-28 11:43 UTC
+# Senderliste – Prüfbericht 2026-12-29 11:12 UTC
 
 143 Sender in der Liste, 79 mit Programmführer. 35 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
 
@@ -58,11 +58,11 @@
 | 52 | TRT Spor 2 | Türkçe | geo (in DE ok) | ?p | – |
 | 53 | TRT Türk | Türkçe | OK | 1440p | ja |
 | 54 | TRT World | Türkçe | OK | 1440p | ja |
-| 55 | TRT Çocuk | Türkçe | OK | 1440p | ja |
+| 55 | TRT Çocuk | Türkçe | geo (in DE ok) | ?p | ja |
 | 56 | A Haber | Türkçe | OK | 1080p | ja |
 | 57 | A Spor SD | Türkçe | OK | 1080p | – |
 | 58 | A2TV | Türkçe | OK | 1080p | – |
-| 59 | ATV | Türkçe | Fehler 2x: TimeoutError | ?p | ja |
+| 59 | ATV | Türkçe | OK | ?p | ja |
 | 60 | Cine 1 | Türkçe | OK | 1080p | – |
 | 61 | CNBC-e | Türkçe | OK | 1080p | ja |
 | 62 | Dream Turk | Türkçe | OK | ?p | ja |
@@ -83,22 +83,22 @@
 | 77 | Power TV | Türkçe | OK | 1080p | ja |
 | 78 | Star TV | Türkçe | OK | ?p | ja |
 | 79 | TBMM TV | Türkçe | OK | ?p | – |
-| 80 | Tele 1 | Türkçe | OK | ?p | ja |
-| 81 | TGRT Haber | Türkçe | OK | ?p | ja |
-| 82 | TJK TV | Türkçe | OK | 1080p | – |
-| 83 | TRT Belgesel | Türkçe | geo (in DE ok) | ?p | ja |
-| 84 | TRT Diyanet Cocuk | Türkçe | OK | 1440p | ja |
-| 85 | TRT Genc | Türkçe | geo (in DE ok) | ?p | ja |
-| 86 | TRT Spor Yildiz | Türkçe | OK | 1440p | ja |
-| 87 | TV 264 | Türkçe | OK | 1080p | – |
-| 88 | TV8 | Türkçe | OK | 1080p | ja |
-| 89 | AlbKanale Music TV | Shqip | OK | 1080p | – |
-| 90 | CNA | Shqip | OK | ?p | – |
-| 91 | News 24 | Shqip | OK | 1080p | – |
-| 92 | Ora News | Shqip | OK | ?p | – |
-| 93 | Syri | Shqip | Fehler 1x: URLError | ?p | ja |
-| 94 | Tropoja | Shqip | OK | 1080p | – |
-| 95 | TV Apollon | Shqip | OK | ?p | – |
+| 80 | TGRT Haber | Türkçe | OK | ?p | ja |
+| 81 | TJK TV | Türkçe | OK | 1080p | – |
+| 82 | TRT Belgesel | Türkçe | geo (in DE ok) | ?p | ja |
+| 83 | TRT Diyanet Cocuk | Türkçe | OK | 1440p | ja |
+| 84 | TRT Genc | Türkçe | OK | 1440p | ja |
+| 85 | TRT Spor Yildiz | Türkçe | OK | 1440p | ja |
+| 86 | TV 264 | Türkçe | OK | 1080p | – |
+| 87 | TV8 | Türkçe | OK | 1080p | ja |
+| 88 | AlbKanale Music TV | Shqip | OK | 1080p | – |
+| 89 | CNA | Shqip | OK | ?p | – |
+| 90 | News 24 | Shqip | OK | 1080p | – |
+| 91 | Ora News | Shqip | OK | ?p | – |
+| 92 | Syri | Shqip | OK | ?p | ja |
+| 93 | Tropoja | Shqip | OK | 1080p | – |
+| 94 | TV Apollon | Shqip | OK | ?p | – |
+| 95 | Vizion Plus | Shqip | OK | 1080p | ja |
 | 96 | Fieri Tv | Shqip | OK | 720p | – |
 | 97 | RTK 3 | Kosova | OK | 720p | ja |
 | 98 | Kohavision | Kosova | OK | ?p | – |
@@ -150,11 +150,10 @@
 
 ## Vorübergehend entfernt
 
-- SCHLAGER DELUXE (Deutsch): 38x HTTP 404
-- TRT Belgesel (Türkçe): 29x HTTP 503
-- Kanali 7 (Shqip): 38x HTTP 404
-- A2 CNN Albania (Shqip): 38x URLError
-- Vizion Plus (Shqip): 1x HTTP 404
-- Vizion Plus (Shqip): 1x HTTP 404
-- Hamburg 1 (Regional): 30x URLError
-- Tide TV (Regional): 30x URLError
+- SCHLAGER DELUXE (Deutsch): 39x HTTP 404
+- TRT Belgesel (Türkçe): 30x HTTP 503
+- Tele 1 (Türkçe): 1x HTTP 404
+- Kanali 7 (Shqip): 39x HTTP 404
+- A2 CNN Albania (Shqip): 39x URLError
+- Hamburg 1 (Regional): 31x URLError
+- Tide TV (Regional): 31x URLError
