@@ -1,6 +1,6 @@
-# Senderliste – Prüfbericht 2027-01-01 11:16 UTC
+# Senderliste – Prüfbericht 2027-01-02 10:30 UTC
 
-143 Sender in der Liste, 78 mit Programmführer. 33 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
+144 Sender in der Liste, 78 mit Programmführer. 32 Einträge verworfen, weil ihr Server nicht auf allowlist.txt steht.
 
 | Nr | Sender | Gruppe | Status | Auflösung | EPG |
 |---|---|---|---|---|---|
@@ -62,7 +62,7 @@
 | 56 | A Haber | Türkçe | OK | 1080p | ja |
 | 57 | A Spor SD | Türkçe | OK | 1080p | – |
 | 58 | A2TV | Türkçe | OK | 1080p | – |
-| 59 | ATV | Türkçe | OK | ?p | ja |
+| 59 | ATV | Türkçe | Fehler 1x: TimeoutError | ?p | ja |
 | 60 | Cine 1 | Türkçe | OK | 1080p | – |
 | 61 | CNBC-e | Türkçe | OK | 1080p | ja |
 | 62 | Dream Turk | Türkçe | OK | ?p | ja |
@@ -86,7 +86,7 @@
 | 80 | TGRT Haber | Türkçe | OK | ?p | ja |
 | 81 | TRT Belgesel | Türkçe | geo (in DE ok) | ?p | ja |
 | 82 | TRT Diyanet Cocuk | Türkçe | OK | 1440p | ja |
-| 83 | TRT Genc | Türkçe | geo (in DE ok) | ?p | ja |
+| 83 | TRT Genc | Türkçe | OK | 1440p | ja |
 | 84 | TRT Spor Yildiz | Türkçe | OK | 1440p | ja |
 | 85 | TV 264 | Türkçe | OK | 1080p | – |
 | 86 | TV8 | Türkçe | OK | 1080p | ja |
@@ -105,7 +105,7 @@
 | 99 | T7 | Kosova | OK | 720p | ja |
 | 100 | TV Arta | Kosova | OK | 720p | ja |
 | 101 | TV Syri | Kosova | OK | 720p | ja |
-| 102 | Al Quran Al Kareem TV | Islam | OK | 1080p | – |
+| 102 | Al Quran Al Kareem TV | Islam | OK | 720p | – |
 | 103 | Al Sunnah Al Nabawiyah TV | Islam | OK | 720p | ja |
 | 104 | Diyanet TV | Islam | OK | 1080p | ja |
 | 105 | Iqraa Africa & Europe | Islam | OK | 1080p | – |
@@ -141,21 +141,21 @@
 | 135 | Regio TV Bodensee | Regional | OK | 1080p | – |
 | 136 | Regio TV Stuttgart | Regional | OK | 1080p | – |
 | 137 | RiC | Regional | OK | 1080p | ja |
-| 138 | Sachsen Eins | Regional | OK | 1080p | – |
-| 139 | Sachsen Fernsehen Chemnitz | Regional | OK | 1080p | – |
-| 140 | Sachsen Fernsehen Leipzig | Regional | OK | 1080p | – |
-| 141 | TV Ingolstadt | Regional | OK | 1080p | – |
-| 142 | Al Jazeera English | International | OK | 1080p | ja |
-| 143 | DW English | International | OK | 1080p | – |
+| 138 | Saarland Fernsehen 1 | Regional | OK | 1080p | – |
+| 139 | Sachsen Eins | Regional | OK | 1080p | – |
+| 140 | Sachsen Fernsehen Chemnitz | Regional | OK | 1080p | – |
+| 141 | Sachsen Fernsehen Leipzig | Regional | OK | 1080p | – |
+| 142 | TV Ingolstadt | Regional | OK | 1080p | – |
+| 143 | Al Jazeera English | International | OK | 1080p | ja |
+| 144 | DW English | International | OK | 1080p | – |
 
 ## Vorübergehend entfernt
 
-- SCHLAGER DELUXE (Deutsch): 42x HTTP 404
-- TRT Belgesel (Türkçe): 33x HTTP 503
-- Tele 1 (Türkçe): 4x HTTP 404
-- TJK TV (Türkçe): 3x HTTP 404
-- Kanali 7 (Shqip): 42x HTTP 404
-- A2 CNN Albania (Shqip): 42x URLError
-- Hamburg 1 (Regional): 34x URLError
-- Saarland Fernsehen 1 (Regional): 1x HTTP 404
-- Tide TV (Regional): 34x URLError
+- SCHLAGER DELUXE (Deutsch): 43x HTTP 404
+- TRT Belgesel (Türkçe): 34x HTTP 503
+- Tele 1 (Türkçe): 5x HTTP 404
+- TJK TV (Türkçe): 4x HTTP 404
+- Kanali 7 (Shqip): 43x HTTP 404
+- A2 CNN Albania (Shqip): 43x URLError
+- Hamburg 1 (Regional): 35x URLError
+- Tide TV (Regional): 35x URLError
